@@ -460,6 +460,35 @@
    "video": true,
    "manual": true,
    "ts": "2026-12-23T18:03:18+00:00"
+  },
+  {
+   "title": "Iran Military Action: Trump Signals No Immediate Plan",
+   "url": "https://ycynews.blogspot.com/2026/12/iran-military-action-trump-signals-no.html",
+   "keywords": [
+    "trump",
+    "eisenkot",
+    "iran",
+    "immediate",
+    "meeting",
+    "plan"
+   ],
+   "category": "Politics",
+   "voice": "explainer",
+   "cluster": "05bb9e4326",
+   "style": "cinematic|blur_matte",
+   "sources": [
+    "ABC News",
+    "BBC",
+    "CBS News",
+    "CNBC",
+    "DW",
+    "Euronews",
+    "France 24",
+    "Hindustan Times"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-23T18:26:20+00:00"
   }
  ],
  "failed": {
@@ -558,7 +587,8 @@
   "8b013038c2",
   "c9f16aec48",
   "6282b8a4e4",
-  "163e5c8a23"
+  "163e5c8a23",
+  "6a1d84c067"
  ],
  "events": [
   {
@@ -679,7 +709,6 @@
   }
  ],
  "voices": [
-  "narrative",
   "wire",
   "qa",
   "explainer",
@@ -690,14 +719,14 @@
   "narrative",
   "wire",
   "analytical",
-  "qa"
+  "qa",
+  "explainer"
  ],
  "stats": {
-  "runs": 36,
-  "posted": 18
+  "runs": 37,
+  "posted": 19
  },
  "styles": [
-  "sepia_soft|corner_cut",
   "noir_blue|bottom_fade",
   "natural|blur_matte",
   "cool_steel|full_bleed",
@@ -716,7 +745,8 @@
   "cool_steel|bottom_fade",
   "cinematic|framed",
   "cool_steel|blur_matte",
-  "vivid_magazine|side_bar"
+  "vivid_magazine|side_bar",
+  "cinematic|blur_matte"
  ],
  "seen": [
   "d92889b86d",
@@ -724,6 +754,13 @@
   "8186d42264",
   "146e7760f8",
   "ce0db22f7d",
-  "50117f3b45"
+  "50117f3b45",
+  "44c7bc9220",
+  "316557aacf",
+  "013db9271f",
+  "212a846ff7",
+  "e605c2befe",
+  "94f0249b6f",
+  "a8e7dcfd55"
  ]
 }
