@@ -360,6 +360,29 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-23T05:45:57+00:00"
+  },
+  {
+   "title": "Maradona medical team found guilty",
+   "url": "https://ycynews.blogspot.com/2026/12/maradona-medical-team-found-guilty.html",
+   "keywords": [
+    "maradona",
+    "diego",
+    "medical",
+    "six",
+    "member",
+    "convicted"
+   ],
+   "category": "Health",
+   "voice": "qa",
+   "cluster": "90b68ae0d4",
+   "style": "cool_steel|bottom_fade",
+   "sources": [
+    "France 24",
+    "The Guardian"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-23T14:21:58+00:00"
   }
  ],
  "failed": {
@@ -448,7 +471,8 @@
   "3af72c9e23",
   "98fef1e00d",
   "975bb230b4",
-  "6e8ca3d88c"
+  "6e8ca3d88c",
+  "8b013038c2"
  ],
  "events": [
   {
@@ -569,7 +593,6 @@
   }
  ],
  "voices": [
-  "analytical",
   "explainer",
   "qa",
   "wire",
@@ -580,14 +603,14 @@
   "analytical",
   "explainer",
   "narrative",
-  "wire"
+  "wire",
+  "qa"
  ],
  "stats": {
-  "runs": 31,
-  "posted": 14
+  "runs": 32,
+  "posted": 15
  },
  "styles": [
-  "natural|full_bleed",
   "faded_film|framed",
   "cinematic|blur_matte",
   "noir_blue|blur_matte",
@@ -606,10 +629,12 @@
   "cool_steel|full_bleed",
   "natural|framed",
   "warm_documentary|blur_matte",
-  "mono_contrast|blur_matte"
+  "mono_contrast|blur_matte",
+  "cool_steel|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
-  "609228e141"
+  "609228e141",
+  "8186d42264"
  ]
 }
