@@ -565,6 +565,31 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-23T23:00:25+00:00"
+  },
+  {
+   "title": "MERS China Cases Raise Concerns",
+   "url": "https://ycynews.blogspot.com/2026/12/mers-china-cases-raise-concerns.html",
+   "keywords": [
+    "mers",
+    "case",
+    "china",
+    "viru",
+    "official",
+    "know"
+   ],
+   "category": "Health",
+   "voice": "wire",
+   "cluster": "138e5b7ed8",
+   "style": "vivid_magazine|framed",
+   "sources": [
+    "BBC",
+    "CBS News",
+    "New York Times",
+    "Washington Post"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-23T23:29:56+00:00"
   }
  ],
  "failed": {
@@ -670,7 +695,8 @@
   "6a1d84c067",
   "5d45cd9198",
   "b499c0b917",
-  "c7947b9194"
+  "c7947b9194",
+  "6c6f594c97"
  ],
  "events": [
   {
@@ -791,7 +817,6 @@
   }
  ],
  "voices": [
-  "wire",
   "analytical",
   "narrative",
   "qa",
@@ -802,14 +827,14 @@
   "wire",
   "analytical",
   "narrative",
-  "qa"
+  "qa",
+  "wire"
  ],
  "stats": {
-  "runs": 42,
-  "posted": 22
+  "runs": 43,
+  "posted": 23
  },
  "styles": [
-  "mono_contrast|blur_matte",
   "natural|corner_cut",
   "warm_documentary|framed",
   "cinematic|corner_cut",
@@ -828,7 +853,8 @@
   "cinematic|blur_matte",
   "cinematic|side_bar",
   "cinematic|bottom_fade",
-  "natural|bottom_fade"
+  "natural|bottom_fade",
+  "vivid_magazine|framed"
  ],
  "seen": [
   "d92889b86d",
