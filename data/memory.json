@@ -431,6 +431,35 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-23T16:49:24+00:00"
+  },
+  {
+   "title": "Lebanese Protests Intensify",
+   "url": "https://ycynews.blogspot.com/2026/12/lebanese-protests-intensify.html",
+   "keywords": [
+    "hezbollah",
+    "beirut",
+    "supporter",
+    "protest",
+    "road",
+    "block"
+   ],
+   "category": "World",
+   "voice": "qa",
+   "cluster": "d3b2428260",
+   "style": "vivid_magazine|side_bar",
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "BBC",
+    "DW",
+    "Euronews",
+    "France 24",
+    "Hindustan Times",
+    "New York Times"
+   ],
+   "video": true,
+   "manual": true,
+   "ts": "2026-12-23T18:03:18+00:00"
   }
  ],
  "failed": {
@@ -452,7 +481,9 @@
   "98faa31bfc": 1798039239.7682965,
   "232f5b9226": 1798040282.6290789,
   "5e8d4b437f": 1798041937.7242134,
-  "adb751e8e5": 1798043117.9825754
+  "adb751e8e5": 1798043117.9825754,
+  "bd0bafa5d9": 1798046751.7076209,
+  "52ae6c1370": 1798048086.4489083
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -526,7 +557,8 @@
   "6e8ca3d88c",
   "8b013038c2",
   "c9f16aec48",
-  "6282b8a4e4"
+  "6282b8a4e4",
+  "163e5c8a23"
  ],
  "events": [
   {
@@ -647,9 +679,6 @@
   }
  ],
  "voices": [
-  "wire",
-  "analytical",
-  "explainer",
   "narrative",
   "wire",
   "qa",
@@ -658,14 +687,16 @@
   "wire",
   "analytical",
   "explainer",
-  "narrative"
+  "narrative",
+  "wire",
+  "analytical",
+  "qa"
  ],
  "stats": {
-  "runs": 35,
-  "posted": 17
+  "runs": 36,
+  "posted": 18
  },
  "styles": [
-  "noir_blue|blur_matte",
   "sepia_soft|corner_cut",
   "noir_blue|bottom_fade",
   "natural|blur_matte",
@@ -684,11 +715,15 @@
   "mono_contrast|blur_matte",
   "cool_steel|bottom_fade",
   "cinematic|framed",
-  "cool_steel|blur_matte"
+  "cool_steel|blur_matte",
+  "vivid_magazine|side_bar"
  ],
  "seen": [
   "d92889b86d",
   "609228e141",
-  "8186d42264"
+  "8186d42264",
+  "146e7760f8",
+  "ce0db22f7d",
+  "50117f3b45"
  ]
 }
