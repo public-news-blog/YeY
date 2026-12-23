@@ -541,6 +541,30 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-23T20:33:04+00:00"
+  },
+  {
+   "title": "PDC World Championship: Van Gerwen in Last 32, Seeds Exit",
+   "url": "https://ycynews.blogspot.com/2026/12/pdc-world-championship-van-gerwen-in.html",
+   "keywords": [
+    "gerwen",
+    "van",
+    "seed",
+    "barry",
+    "michael",
+    "keane"
+   ],
+   "category": "Sports",
+   "voice": "qa",
+   "cluster": "b01873d040",
+   "style": "natural|bottom_fade",
+   "sources": [
+    "BBC",
+    "Sky Sports",
+    "The Guardian"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-23T23:00:25+00:00"
   }
  ],
  "failed": {
@@ -563,7 +587,11 @@
   "bd44a8032f": 1798054657.1785884,
   "fad46b35dc": 1798055362.032817,
   "57a1eabafc": 1798056078.710664,
-  "ef9dff42c4": 1798056764.9583213
+  "ef9dff42c4": 1798056764.9583213,
+  "62901504d8": 1798062329.7744415,
+  "f8b3255289": 1798063562.907254,
+  "ff6a5216bf": 1798064620.6572661,
+  "e5fbfcdd91": 1798065818.0787125
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -641,7 +669,8 @@
   "163e5c8a23",
   "6a1d84c067",
   "5d45cd9198",
-  "b499c0b917"
+  "b499c0b917",
+  "c7947b9194"
  ],
  "events": [
   {
@@ -762,25 +791,24 @@
   }
  ],
  "voices": [
-  "narrative",
   "wire",
   "analytical",
+  "narrative",
   "qa",
+  "wire",
+  "analytical",
+  "narrative",
   "explainer",
   "wire",
   "analytical",
   "narrative",
-  "qa",
-  "wire",
-  "analytical",
-  "narrative"
+  "qa"
  ],
  "stats": {
-  "runs": 40,
-  "posted": 21
+  "runs": 42,
+  "posted": 22
  },
  "styles": [
-  "cool_steel|full_bleed",
   "mono_contrast|blur_matte",
   "natural|corner_cut",
   "warm_documentary|framed",
@@ -799,7 +827,8 @@
   "vivid_magazine|side_bar",
   "cinematic|blur_matte",
   "cinematic|side_bar",
-  "cinematic|bottom_fade"
+  "cinematic|bottom_fade",
+  "natural|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
