@@ -383,6 +383,30 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-23T14:21:58+00:00"
+  },
+  {
+   "title": "Werwulf: Robert Eggers' Dark Christmas Release",
+   "url": "https://ycynews.blogspot.com/2026/12/werwulf-robert-eggers-dark-christmas.html",
+   "keywords": [
+    "egger",
+    "werwulf",
+    "robert",
+    "nightmare",
+    "yet",
+    "movie"
+   ],
+   "category": "Entertainment",
+   "voice": "explainer",
+   "cluster": "5367a0baf7",
+   "style": "cinematic|framed",
+   "sources": [
+    "Deadline",
+    "The Verge",
+    "Variety"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-23T16:39:36+00:00"
   }
  ],
  "failed": {
@@ -400,7 +424,11 @@
   "d691e65d51": 1798030891.5510197,
   "3b20708b6b": 1798032108.0633414,
   "d3afbf23d2": 1798033059.3185673,
-  "a639f82568": 1798033823.6227996
+  "a639f82568": 1798033823.6227996,
+  "98faa31bfc": 1798039239.7682965,
+  "232f5b9226": 1798040282.6290789,
+  "5e8d4b437f": 1798041937.7242134,
+  "adb751e8e5": 1798043117.9825754
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -472,7 +500,8 @@
   "98fef1e00d",
   "975bb230b4",
   "6e8ca3d88c",
-  "8b013038c2"
+  "8b013038c2",
+  "c9f16aec48"
  ],
  "events": [
   {
@@ -593,25 +622,24 @@
   }
  ],
  "voices": [
-  "explainer",
-  "qa",
-  "wire",
-  "narrative",
-  "explainer",
   "qa",
   "wire",
   "analytical",
   "explainer",
   "narrative",
   "wire",
-  "qa"
+  "qa",
+  "explainer",
+  "narrative",
+  "wire",
+  "analytical",
+  "explainer"
  ],
  "stats": {
-  "runs": 32,
-  "posted": 15
+  "runs": 34,
+  "posted": 16
  },
  "styles": [
-  "faded_film|framed",
   "cinematic|blur_matte",
   "noir_blue|blur_matte",
   "sepia_soft|corner_cut",
@@ -630,7 +658,8 @@
   "natural|framed",
   "warm_documentary|blur_matte",
   "mono_contrast|blur_matte",
-  "cool_steel|bottom_fade"
+  "cool_steel|bottom_fade",
+  "cinematic|framed"
  ],
  "seen": [
   "d92889b86d",
