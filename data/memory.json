@@ -407,6 +407,30 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-23T16:39:36+00:00"
+  },
+  {
+   "title": "Bolivian Floods Traps Miners",
+   "url": "https://ycynews.blogspot.com/2026/12/bolivian-floods-traps-miners.html",
+   "keywords": [
+    "flood",
+    "miner",
+    "bolivian",
+    "trapped",
+    "deadly",
+    "trap"
+   ],
+   "category": "Environment",
+   "voice": "narrative",
+   "cluster": "4bdf97f81b",
+   "style": "cool_steel|blur_matte",
+   "sources": [
+    "Straits Times",
+    "The Guardian",
+    "The Hindu"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-23T16:49:24+00:00"
   }
  ],
  "failed": {
@@ -501,7 +525,8 @@
   "975bb230b4",
   "6e8ca3d88c",
   "8b013038c2",
-  "c9f16aec48"
+  "c9f16aec48",
+  "6282b8a4e4"
  ],
  "events": [
   {
@@ -622,7 +647,6 @@
   }
  ],
  "voices": [
-  "qa",
   "wire",
   "analytical",
   "explainer",
@@ -633,14 +657,14 @@
   "narrative",
   "wire",
   "analytical",
-  "explainer"
+  "explainer",
+  "narrative"
  ],
  "stats": {
-  "runs": 34,
-  "posted": 16
+  "runs": 35,
+  "posted": 17
  },
  "styles": [
-  "cinematic|blur_matte",
   "noir_blue|blur_matte",
   "sepia_soft|corner_cut",
   "noir_blue|bottom_fade",
@@ -659,7 +683,8 @@
   "warm_documentary|blur_matte",
   "mono_contrast|blur_matte",
   "cool_steel|bottom_fade",
-  "cinematic|framed"
+  "cinematic|framed",
+  "cool_steel|blur_matte"
  ],
  "seen": [
   "d92889b86d",
