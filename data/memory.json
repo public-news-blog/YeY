@@ -489,14 +489,32 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-23T18:26:20+00:00"
+  },
+  {
+   "title": "Bitcoin rallies after Anthropic review on quantum",
+   "url": "https://ycynews.blogspot.com/2026/12/bitcoin-rallies-after-anthropic-review.html",
+   "keywords": [
+    "bitcoin",
+    "quantum",
+    "anthropic",
+    "shaulov",
+    "49",
+    "review"
+   ],
+   "category": "Business",
+   "voice": "analytical",
+   "cluster": "28ff1bf169",
+   "style": "cinematic|side_bar",
+   "sources": [
+    "CNBC",
+    "Cointelegraph"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-23T20:20:48+00:00"
   }
  ],
  "failed": {
-  "49440334a7": 1797964834.3529813,
-  "214eb0d232": 1797965448.211354,
-  "fe36cbf893": 1797966351.0074334,
-  "d0a197a007": 1797967069.9633048,
-  "d26a0c6adf": 1797967752.1918132,
   "cc4f49f31c": 1798027397.3171594,
   "9a2fbf8aa3": 1798028050.6800342,
   "f4d6e0f2a8": 1798028719.144246,
@@ -511,7 +529,12 @@
   "5e8d4b437f": 1798041937.7242134,
   "adb751e8e5": 1798043117.9825754,
   "bd0bafa5d9": 1798046751.7076209,
-  "52ae6c1370": 1798048086.4489083
+  "52ae6c1370": 1798048086.4489083,
+  "3a8e9b2d81": 1798054040.865008,
+  "bd44a8032f": 1798054657.1785884,
+  "fad46b35dc": 1798055362.032817,
+  "57a1eabafc": 1798056078.710664,
+  "ef9dff42c4": 1798056764.9583213
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -587,7 +610,8 @@
   "c9f16aec48",
   "6282b8a4e4",
   "163e5c8a23",
-  "6a1d84c067"
+  "6a1d84c067",
+  "5d45cd9198"
  ],
  "events": [
   {
@@ -708,25 +732,24 @@
   }
  ],
  "voices": [
-  "wire",
-  "qa",
-  "explainer",
-  "narrative",
-  "wire",
-  "analytical",
   "explainer",
   "narrative",
   "wire",
   "analytical",
   "qa",
-  "explainer"
+  "explainer",
+  "wire",
+  "analytical",
+  "narrative",
+  "qa",
+  "wire",
+  "analytical"
  ],
  "stats": {
-  "runs": 37,
-  "posted": 19
+  "runs": 39,
+  "posted": 20
  },
  "styles": [
-  "noir_blue|bottom_fade",
   "natural|blur_matte",
   "cool_steel|full_bleed",
   "mono_contrast|blur_matte",
@@ -745,7 +768,8 @@
   "cinematic|framed",
   "cool_steel|blur_matte",
   "vivid_magazine|side_bar",
-  "cinematic|blur_matte"
+  "cinematic|blur_matte",
+  "cinematic|side_bar"
  ],
  "seen": [
   "d92889b86d",
