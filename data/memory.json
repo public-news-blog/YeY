@@ -613,6 +613,33 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T02:18:00+00:00"
+  },
+  {
+   "title": "Ukraine-Russia Christmas Ceasefire Begins",
+   "url": "https://ycynews.blogspot.com/2026/12/ukraine-russia-christmas-ceasefire.html",
+   "keywords": [
+    "ceasefire",
+    "ukraine",
+    "christma",
+    "begin",
+    "effect",
+    "ukraine-russia"
+   ],
+   "category": "World",
+   "voice": "wire",
+   "cluster": "7a60c0b9c5",
+   "style": "natural|full_bleed",
+   "sources": [
+    "CBS News",
+    "DW",
+    "France 24",
+    "NBC News",
+    "Sky News",
+    "The Independent"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T04:46:29+00:00"
   }
  ],
  "failed": {
@@ -630,8 +657,8 @@
   "5e8d4b437f": 1798072168.743063,
   "adb751e8e5": 1798043117.9825754,
   "bd0bafa5d9": 1798075645.711486,
-  "52ae6c1370": 1798048086.4489083,
-  "3a8e9b2d81": 1798054040.865008,
+  "52ae6c1370": 1798082433.5230315,
+  "3a8e9b2d81": 1798083434.2705183,
   "bd44a8032f": 1798054657.1785884,
   "fad46b35dc": 1798055362.032817,
   "57a1eabafc": 1798056078.710664,
@@ -647,7 +674,12 @@
   "38f29bccdb": 1798074710.335882,
   "9f553ecd3d": 1798075079.8024523,
   "8cac7d4b48": 1798077134.2312722,
-  "2485708307": 1798078090.1466355
+  "2485708307": 1798078090.1466355,
+  "edf9e2abfd": 1798081099.4312942,
+  "9721332f5f": 1798084370.8523388,
+  "bfb051a937": 1798085311.1073864,
+  "7ca35df114": 1798085645.8932102,
+  "844a90b3cf": 1798086753.4238238
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -728,7 +760,8 @@
   "b499c0b917",
   "c7947b9194",
   "6c6f594c97",
-  "675a61f899"
+  "675a61f899",
+  "79724d4112"
  ],
  "events": [
   {
@@ -846,28 +879,35 @@
   {
    "t": "2026-12-22T10:10:35+00:00",
    "m": "panel failed: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1187/chrome-linux/headless_shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the foll"
+  },
+  {
+   "t": "2026-12-24T04:10:04+00:00",
+   "m": "writer failed: plan invalid"
+  },
+  {
+   "t": "2026-12-24T04:14:05+00:00",
+   "m": "writer failed: 'int' object is not iterable"
   }
  ],
  "voices": [
   "explainer",
-  "narrative",
-  "qa",
-  "wire",
   "analytical",
   "narrative",
   "qa",
-  "wire",
   "explainer",
   "analytical",
   "narrative",
-  "qa"
+  "wire",
+  "qa",
+  "analytical",
+  "explainer",
+  "wire"
  ],
  "stats": {
-  "runs": 47,
-  "posted": 24
+  "runs": 50,
+  "posted": 25
  },
  "styles": [
-  "warm_documentary|framed",
   "cinematic|corner_cut",
   "cinematic|blur_matte",
   "vivid_magazine|side_bar",
@@ -886,7 +926,8 @@
   "cinematic|bottom_fade",
   "natural|bottom_fade",
   "vivid_magazine|framed",
-  "warm_documentary|blur_matte"
+  "warm_documentary|blur_matte",
+  "natural|full_bleed"
  ],
  "seen": [
   "d92889b86d",
