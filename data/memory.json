@@ -949,6 +949,31 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-24T22:01:55+00:00"
+  },
+  {
+   "title": "Trump Library Suit Dismissed",
+   "url": "https://ycynews.blogspot.com/2026/12/trump-library-suit-dismissed.html",
+   "keywords": [
+    "library",
+    "miami",
+    "judge",
+    "presidential",
+    "planned",
+    "lawsuit"
+   ],
+   "category": "Politics",
+   "voice": "wire",
+   "cluster": "ca4f4fba56",
+   "style": "vivid_magazine|corner_cut",
+   "sources": [
+    "ABC News",
+    "New York Times",
+    "The Hill",
+    "The Independent"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T23:16:51+00:00"
   }
  ],
  "failed": {
@@ -957,9 +982,6 @@
   "bd0bafa5d9": 1798075645.711486,
   "52ae6c1370": 1798108021.7193608,
   "3a8e9b2d81": 1798121291.6427338,
-  "f8b3255289": 1798063562.907254,
-  "ff6a5216bf": 1798064620.6572661,
-  "e5fbfcdd91": 1798065818.0787125,
   "a53f4d9086": 1798072781.7098713,
   "8c307fc7e1": 1798073258.7397792,
   "aa7ae612e5": 1798073760.131752,
@@ -1003,7 +1025,8 @@
   "17a49d8359": 1798142867.0953498,
   "5802bba5eb": 1798146106.989486,
   "c00adb1cd3": 1798147217.1827683,
-  "09199f08df": 1798149112.6993017
+  "09199f08df": 1798149112.6993017,
+  "fb772f803f": 1798153133.7295914
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1097,7 +1120,8 @@
   "62b7f8a683",
   "efb8c98c45",
   "6241c25e87",
-  "b366c595a5"
+  "b366c595a5",
+  "83f96c08ef"
  ],
  "events": [
   {
@@ -1234,8 +1258,6 @@
   }
  ],
  "voices": [
-  "narrative",
-  "wire",
   "qa",
   "analytical",
   "narrative",
@@ -1245,14 +1267,15 @@
   "analytical",
   "wire",
   "narrative",
-  "qa"
+  "qa",
+  "analytical",
+  "wire"
  ],
  "stats": {
-  "runs": 71,
-  "posted": 37
+  "runs": 72,
+  "posted": 38
  },
  "styles": [
-  "vivid_magazine|side_bar",
   "cinematic|blur_matte",
   "cinematic|side_bar",
   "cinematic|bottom_fade",
@@ -1271,7 +1294,8 @@
   "natural|side_bar",
   "vivid_magazine|side_bar",
   "cool_steel|framed",
-  "natural|full_bleed"
+  "natural|full_bleed",
+  "vivid_magazine|corner_cut"
  ],
  "seen": [
   "d92889b86d",
