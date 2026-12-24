@@ -697,6 +697,31 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-24T06:03:24+00:00"
+  },
+  {
+   "title": "Tesla CyberCab Delivered to Private Customer",
+   "url": "https://ycynews.blogspot.com/2026/12/tesla-cybercab-delivered-to-private.html",
+   "keywords": [
+    "cybercab",
+    "tesla",
+    "deliver",
+    "private",
+    "buyer",
+    "customer"
+   ],
+   "category": "Technology",
+   "voice": "narrative",
+   "cluster": "12782ea7c0",
+   "style": "warm_documentary|bottom_fade",
+   "sources": [
+    "Electrek",
+    "Straits Times",
+    "TechCrunch",
+    "The Verge"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T07:26:59+00:00"
   }
  ],
  "failed": {
@@ -737,7 +762,8 @@
   "bfb051a937": 1798085311.1073864,
   "7ca35df114": 1798085645.8932102,
   "844a90b3cf": 1798086753.4238238,
-  "f9bc95a86f": 1798088666.2163444
+  "f9bc95a86f": 1798088666.2163444,
+  "89dd4a0740": 1798096127.8882594
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -821,7 +847,8 @@
   "675a61f899",
   "79724d4112",
   "f24669fb9d",
-  "2745614145"
+  "2745614145",
+  "578448a21b"
  ],
  "events": [
   {
@@ -950,8 +977,6 @@
   }
  ],
  "voices": [
-  "qa",
-  "explainer",
   "analytical",
   "narrative",
   "wire",
@@ -961,14 +986,15 @@
   "wire",
   "narrative",
   "analytical",
-  "explainer"
+  "explainer",
+  "qa",
+  "narrative"
  ],
  "stats": {
-  "runs": 52,
-  "posted": 27
+  "runs": 53,
+  "posted": 28
  },
  "styles": [
-  "vivid_magazine|side_bar",
   "natural|full_bleed",
   "natural|blur_matte",
   "cool_steel|full_bleed",
@@ -987,7 +1013,8 @@
   "warm_documentary|blur_matte",
   "natural|full_bleed",
   "natural|framed",
-  "warm_documentary|corner_cut"
+  "warm_documentary|corner_cut",
+  "warm_documentary|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
