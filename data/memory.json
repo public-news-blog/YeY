@@ -803,25 +803,39 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T11:06:22+00:00"
+  },
+  {
+   "title": "Israel-EU Relations Reset Under New PM",
+   "url": "https://ycynews.blogspot.com/2026/12/israel-eu-relations-reset-under-new-pm.html",
+   "keywords": [
+    "israel",
+    "eisenkot",
+    "reset",
+    "tone",
+    "wine",
+    "bottle"
+   ],
+   "category": "Politics",
+   "voice": "narrative",
+   "cluster": "4435d64fe0",
+   "style": "natural|corner_cut",
+   "sources": [
+    "Al Jazeera",
+    "New York Times"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T14:40:56+00:00"
   }
  ],
  "failed": {
-  "cc4f49f31c": 1798027397.3171594,
-  "9a2fbf8aa3": 1798028050.6800342,
-  "f4d6e0f2a8": 1798028719.144246,
-  "ee2cff0b5a": 1798029304.0494606,
-  "db093e5b50": 1798030027.6771715,
-  "d691e65d51": 1798030891.5510197,
-  "3b20708b6b": 1798032108.0633414,
-  "d3afbf23d2": 1798033059.3185673,
-  "a639f82568": 1798033823.6227996,
   "98faa31bfc": 1798071306.2681246,
   "232f5b9226": 1798040282.6290789,
   "5e8d4b437f": 1798072168.743063,
   "adb751e8e5": 1798043117.9825754,
   "bd0bafa5d9": 1798075645.711486,
   "52ae6c1370": 1798108021.7193608,
-  "3a8e9b2d81": 1798083434.2705183,
+  "3a8e9b2d81": 1798121291.6427338,
   "bd44a8032f": 1798054657.1785884,
   "fad46b35dc": 1798055362.032817,
   "57a1eabafc": 1798056078.710664,
@@ -843,14 +857,19 @@
   "bfb051a937": 1798109158.0202873,
   "7ca35df114": 1798108567.7756078,
   "844a90b3cf": 1798086753.4238238,
-  "f9bc95a86f": 1798088666.2163444,
+  "f9bc95a86f": 1798115566.7028868,
   "89dd4a0740": 1798096127.8882594,
   "ec9f40a89b": 1798103333.1506832,
   "947ceabe00": 1798104432.1173108,
   "509fd1f477": 1798105245.0335329,
   "5da1939af5": 1798107116.0472662,
   "309d1c37f3": 1798107518.3283572,
-  "1b680e2ad4": 1798110087.5213296
+  "1b680e2ad4": 1798110087.5213296,
+  "cb0bc17d6b": 1798116490.471268,
+  "f6d5711427": 1798117821.4765797,
+  "ae91323d72": 1798118900.0308418,
+  "e76998858b": 1798120103.1552522,
+  "61e256a909": 1798122293.2417538
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -938,7 +957,8 @@
   "578448a21b",
   "eb087d3fcb",
   "1b61325dcb",
-  "982efd5474"
+  "982efd5474",
+  "8a7e639bf0"
  ],
  "events": [
   {
@@ -1068,24 +1088,23 @@
  ],
  "voices": [
   "explainer",
-  "analytical",
   "narrative",
-  "qa",
-  "explainer",
-  "analytical",
   "wire",
   "qa",
   "explainer",
   "narrative",
   "wire",
-  "qa"
+  "qa",
+  "analytical",
+  "explainer",
+  "wire",
+  "narrative"
  ],
  "stats": {
-  "runs": 59,
-  "posted": 31
+  "runs": 62,
+  "posted": 32
  },
  "styles": [
-  "natural|framed",
   "warm_documentary|blur_matte",
   "mono_contrast|blur_matte",
   "cool_steel|bottom_fade",
@@ -1104,7 +1123,8 @@
   "warm_documentary|bottom_fade",
   "vivid_magazine|corner_cut",
   "cinematic|side_bar",
-  "natural|bottom_fade"
+  "natural|bottom_fade",
+  "natural|corner_cut"
  ],
  "seen": [
   "d92889b86d",
