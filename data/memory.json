@@ -897,6 +897,29 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T20:12:31+00:00"
+  },
+  {
+   "title": "Cambridge Univ. Resignations Calls",
+   "url": "https://ycynews.blogspot.com/2026/12/cambridge-univ-resignations-calls.html",
+   "keywords": [
+    "university",
+    "cambridge",
+    "resign",
+    "vice-chancellor",
+    "face",
+    "call"
+   ],
+   "category": "Education",
+   "voice": "wire",
+   "cluster": "6f45c8320a",
+   "style": "cool_steel|framed",
+   "sources": [
+    "The Guardian",
+    "The Hindu"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T21:30:14+00:00"
   }
  ],
  "failed": {
@@ -949,7 +972,9 @@
   "678a1776c7": 1798138708.4313726,
   "a1a873f753": 1798141734.1794558,
   "ac9647739f": 1798142328.8816903,
-  "17a49d8359": 1798142867.0953498
+  "17a49d8359": 1798142867.0953498,
+  "5802bba5eb": 1798146106.989486,
+  "c00adb1cd3": 1798147217.1827683
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1041,7 +1066,8 @@
   "8a7e639bf0",
   "1077646156",
   "62b7f8a683",
-  "efb8c98c45"
+  "efb8c98c45",
+  "6241c25e87"
  ],
  "events": [
   {
@@ -1178,9 +1204,6 @@
   }
  ],
  "voices": [
-  "explainer",
-  "wire",
-  "qa",
   "analytical",
   "explainer",
   "narrative",
@@ -1189,14 +1212,16 @@
   "analytical",
   "narrative",
   "wire",
-  "explainer"
+  "explainer",
+  "qa",
+  "analytical",
+  "wire"
  ],
  "stats": {
-  "runs": 69,
-  "posted": 35
+  "runs": 70,
+  "posted": 36
  },
  "styles": [
-  "cinematic|framed",
   "cool_steel|blur_matte",
   "vivid_magazine|side_bar",
   "cinematic|blur_matte",
@@ -1215,7 +1240,8 @@
   "natural|corner_cut",
   "cinematic|full_bleed",
   "natural|side_bar",
-  "vivid_magazine|side_bar"
+  "vivid_magazine|side_bar",
+  "cool_steel|framed"
  ],
  "seen": [
   "d92889b86d",
