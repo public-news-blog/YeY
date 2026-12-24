@@ -776,6 +776,33 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-24T09:57:00+00:00"
+  },
+  {
+   "title": "Jimmy Lai Released Amid Illness Concerns",
+   "url": "https://ycynews.blogspot.com/2026/12/jimmy-lai-released-amid-illness-concerns.html",
+   "keywords": [
+    "lai",
+    "jimmy",
+    "hong",
+    "kong",
+    "release",
+    "tycoon"
+   ],
+   "category": "World",
+   "voice": "qa",
+   "cluster": "0aee6516e2",
+   "style": "natural|bottom_fade",
+   "sources": [
+    "BBC",
+    "New York Times",
+    "Sky News",
+    "The Guardian",
+    "The Independent",
+    "Washington Post"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T11:06:22+00:00"
   }
  ],
  "failed": {
@@ -793,7 +820,7 @@
   "5e8d4b437f": 1798072168.743063,
   "adb751e8e5": 1798043117.9825754,
   "bd0bafa5d9": 1798075645.711486,
-  "52ae6c1370": 1798082433.5230315,
+  "52ae6c1370": 1798108021.7193608,
   "3a8e9b2d81": 1798083434.2705183,
   "bd44a8032f": 1798054657.1785884,
   "fad46b35dc": 1798055362.032817,
@@ -812,15 +839,18 @@
   "8cac7d4b48": 1798077134.2312722,
   "2485708307": 1798078090.1466355,
   "edf9e2abfd": 1798081099.4312942,
-  "9721332f5f": 1798084370.8523388,
-  "bfb051a937": 1798085311.1073864,
-  "7ca35df114": 1798085645.8932102,
+  "9721332f5f": 1798109538.6902525,
+  "bfb051a937": 1798109158.0202873,
+  "7ca35df114": 1798108567.7756078,
   "844a90b3cf": 1798086753.4238238,
   "f9bc95a86f": 1798088666.2163444,
   "89dd4a0740": 1798096127.8882594,
   "ec9f40a89b": 1798103333.1506832,
   "947ceabe00": 1798104432.1173108,
-  "509fd1f477": 1798105245.0335329
+  "509fd1f477": 1798105245.0335329,
+  "5da1939af5": 1798107116.0472662,
+  "309d1c37f3": 1798107518.3283572,
+  "1b680e2ad4": 1798110087.5213296
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -907,7 +937,8 @@
   "2745614145",
   "578448a21b",
   "eb087d3fcb",
-  "1b61325dcb"
+  "1b61325dcb",
+  "982efd5474"
  ],
  "events": [
   {
@@ -1037,24 +1068,23 @@
  ],
  "voices": [
   "explainer",
-  "wire",
-  "narrative",
   "analytical",
-  "explainer",
+  "narrative",
   "qa",
-  "narrative",
-  "wire",
   "explainer",
   "analytical",
+  "wire",
+  "qa",
+  "explainer",
   "narrative",
+  "wire",
   "qa"
  ],
  "stats": {
-  "runs": 56,
-  "posted": 30
+  "runs": 59,
+  "posted": 31
  },
  "styles": [
-  "cool_steel|full_bleed",
   "natural|framed",
   "warm_documentary|blur_matte",
   "mono_contrast|blur_matte",
@@ -1073,7 +1103,8 @@
   "warm_documentary|corner_cut",
   "warm_documentary|bottom_fade",
   "vivid_magazine|corner_cut",
-  "cinematic|side_bar"
+  "cinematic|side_bar",
+  "natural|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
