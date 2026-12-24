@@ -640,6 +640,34 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T04:46:29+00:00"
+  },
+  {
+   "title": "Trump Red Cross deal sparks ethics concerns",
+   "url": "https://ycynews.blogspot.com/2026/12/trump-red-cross-deal-sparks-ethics.html",
+   "keywords": [
+    "cross",
+    "red",
+    "foundation",
+    "library",
+    "trump",
+    "headquarter"
+   ],
+   "category": "Politics",
+   "voice": "analytical",
+   "cluster": "29c4b18d1b",
+   "style": "natural|framed",
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "BBC",
+    "Euronews",
+    "NBC News",
+    "NPR",
+    "Snopes"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T05:16:09+00:00"
   }
  ],
  "failed": {
@@ -679,7 +707,8 @@
   "9721332f5f": 1798084370.8523388,
   "bfb051a937": 1798085311.1073864,
   "7ca35df114": 1798085645.8932102,
-  "844a90b3cf": 1798086753.4238238
+  "844a90b3cf": 1798086753.4238238,
+  "f9bc95a86f": 1798088666.2163444
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -761,7 +790,8 @@
   "c7947b9194",
   "6c6f594c97",
   "675a61f899",
-  "79724d4112"
+  "79724d4112",
+  "f24669fb9d"
  ],
  "events": [
   {
@@ -890,8 +920,6 @@
   }
  ],
  "voices": [
-  "explainer",
-  "analytical",
   "narrative",
   "qa",
   "explainer",
@@ -901,14 +929,15 @@
   "qa",
   "analytical",
   "explainer",
-  "wire"
+  "wire",
+  "narrative",
+  "analytical"
  ],
  "stats": {
-  "runs": 50,
-  "posted": 25
+  "runs": 51,
+  "posted": 26
  },
  "styles": [
-  "cinematic|corner_cut",
   "cinematic|blur_matte",
   "vivid_magazine|side_bar",
   "natural|full_bleed",
@@ -927,7 +956,8 @@
   "natural|bottom_fade",
   "vivid_magazine|framed",
   "warm_documentary|blur_matte",
-  "natural|full_bleed"
+  "natural|full_bleed",
+  "natural|framed"
  ],
  "seen": [
   "d92889b86d",
