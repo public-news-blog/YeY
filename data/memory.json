@@ -722,6 +722,31 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T07:26:59+00:00"
+  },
+  {
+   "title": "Tiger Woods PGA Tour",
+   "url": "https://ycynews.blogspot.com/2026/12/tiger-woods-pga-tour.html",
+   "keywords": [
+    "wood",
+    "tour",
+    "exemption",
+    "pga",
+    "play",
+    "tiger"
+   ],
+   "category": "Sports",
+   "voice": "wire",
+   "cluster": "0c9bbdbc9e",
+   "style": "vivid_magazine|corner_cut",
+   "sources": [
+    "BBC",
+    "CBS Sports",
+    "Japan Times",
+    "Sky Sports"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T08:07:23+00:00"
   }
  ],
  "failed": {
@@ -848,7 +873,8 @@
   "79724d4112",
   "f24669fb9d",
   "2745614145",
-  "578448a21b"
+  "578448a21b",
+  "eb087d3fcb"
  ],
  "events": [
   {
@@ -977,7 +1003,6 @@
   }
  ],
  "voices": [
-  "analytical",
   "narrative",
   "wire",
   "qa",
@@ -988,14 +1013,14 @@
   "analytical",
   "explainer",
   "qa",
-  "narrative"
+  "narrative",
+  "wire"
  ],
  "stats": {
-  "runs": 53,
-  "posted": 28
+  "runs": 54,
+  "posted": 29
  },
  "styles": [
-  "natural|full_bleed",
   "natural|blur_matte",
   "cool_steel|full_bleed",
   "natural|framed",
@@ -1014,7 +1039,8 @@
   "natural|full_bleed",
   "natural|framed",
   "warm_documentary|corner_cut",
-  "warm_documentary|bottom_fade"
+  "warm_documentary|bottom_fade",
+  "vivid_magazine|corner_cut"
  ],
  "seen": [
   "d92889b86d",
