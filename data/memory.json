@@ -920,6 +920,35 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T21:30:14+00:00"
+  },
+  {
+   "title": "Pakistan Funeral Bombing Kills 21",
+   "url": "https://ycynews.blogspot.com/2026/12/pakistan-funeral-bombing-kills-21.html",
+   "keywords": [
+    "suicide",
+    "funeral",
+    "pakistan",
+    "bomber",
+    "least",
+    "27"
+   ],
+   "category": "World",
+   "voice": "qa",
+   "cluster": "4bddbb2b8e",
+   "style": "natural|full_bleed",
+   "sources": [
+    "BBC",
+    "DW",
+    "Euronews",
+    "France 24",
+    "Hindustan Times",
+    "NPR",
+    "New York Times",
+    "SCMP"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-24T22:01:55+00:00"
   }
  ],
  "failed": {
@@ -928,7 +957,6 @@
   "bd0bafa5d9": 1798075645.711486,
   "52ae6c1370": 1798108021.7193608,
   "3a8e9b2d81": 1798121291.6427338,
-  "62901504d8": 1798062329.7744415,
   "f8b3255289": 1798063562.907254,
   "ff6a5216bf": 1798064620.6572661,
   "e5fbfcdd91": 1798065818.0787125,
@@ -974,7 +1002,8 @@
   "ac9647739f": 1798142328.8816903,
   "17a49d8359": 1798142867.0953498,
   "5802bba5eb": 1798146106.989486,
-  "c00adb1cd3": 1798147217.1827683
+  "c00adb1cd3": 1798147217.1827683,
+  "09199f08df": 1798149112.6993017
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1067,7 +1096,8 @@
   "1077646156",
   "62b7f8a683",
   "efb8c98c45",
-  "6241c25e87"
+  "6241c25e87",
+  "b366c595a5"
  ],
  "events": [
   {
@@ -1204,8 +1234,6 @@
   }
  ],
  "voices": [
-  "analytical",
-  "explainer",
   "narrative",
   "wire",
   "qa",
@@ -1215,14 +1243,15 @@
   "explainer",
   "qa",
   "analytical",
-  "wire"
+  "wire",
+  "narrative",
+  "qa"
  ],
  "stats": {
-  "runs": 70,
-  "posted": 36
+  "runs": 71,
+  "posted": 37
  },
  "styles": [
-  "cool_steel|blur_matte",
   "vivid_magazine|side_bar",
   "cinematic|blur_matte",
   "cinematic|side_bar",
@@ -1241,7 +1270,8 @@
   "cinematic|full_bleed",
   "natural|side_bar",
   "vivid_magazine|side_bar",
-  "cool_steel|framed"
+  "cool_steel|framed",
+  "natural|full_bleed"
  ],
  "seen": [
   "d92889b86d",
@@ -1264,6 +1294,9 @@
   "e4e045840a",
   "6e49f45eae",
   "8cd54a37f8",
-  "17f25f46cf"
+  "17f25f46cf",
+  "0375e8e9e5",
+  "237fc442ac",
+  "d2c73a5284"
  ]
 }
