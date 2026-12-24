@@ -590,6 +590,29 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-23T23:29:56+00:00"
+  },
+  {
+   "title": "BBC Iran Threat",
+   "url": "https://ycynews.blogspot.com/2026/12/bbc-iran-threat.html",
+   "keywords": [
+    "target",
+    "military",
+    "called",
+    "bbc",
+    "appeal",
+    "iran"
+   ],
+   "category": "Entertainment",
+   "voice": "qa",
+   "cluster": "7c7fe9126e",
+   "style": "warm_documentary|blur_matte",
+   "sources": [
+    "BBC",
+    "Straits Times"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T02:18:00+00:00"
   }
  ],
  "failed": {
@@ -622,7 +645,9 @@
   "aa7ae612e5": 1798073760.131752,
   "20e9dcefc3": 1798074201.2722657,
   "38f29bccdb": 1798074710.335882,
-  "9f553ecd3d": 1798075079.8024523
+  "9f553ecd3d": 1798075079.8024523,
+  "8cac7d4b48": 1798077134.2312722,
+  "2485708307": 1798078090.1466355
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -702,7 +727,8 @@
   "5d45cd9198",
   "b499c0b917",
   "c7947b9194",
-  "6c6f594c97"
+  "6c6f594c97",
+  "675a61f899"
  ],
  "events": [
   {
@@ -823,9 +849,6 @@
   }
  ],
  "voices": [
-  "narrative",
-  "qa",
-  "wire",
   "explainer",
   "narrative",
   "qa",
@@ -834,14 +857,16 @@
   "narrative",
   "qa",
   "wire",
-  "explainer"
+  "explainer",
+  "analytical",
+  "narrative",
+  "qa"
  ],
  "stats": {
-  "runs": 46,
-  "posted": 23
+  "runs": 47,
+  "posted": 24
  },
  "styles": [
-  "natural|corner_cut",
   "warm_documentary|framed",
   "cinematic|corner_cut",
   "cinematic|blur_matte",
@@ -860,7 +885,8 @@
   "cinematic|side_bar",
   "cinematic|bottom_fade",
   "natural|bottom_fade",
-  "vivid_magazine|framed"
+  "vivid_magazine|framed",
+  "warm_documentary|blur_matte"
  ],
  "seen": [
   "d92889b86d",
