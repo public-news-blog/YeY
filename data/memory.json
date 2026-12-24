@@ -874,6 +874,29 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T19:03:22+00:00"
+  },
+  {
+   "title": "Singapore Health AI Hack: 1M Data Exposed",
+   "url": "https://ycynews.blogspot.com/2026/12/singapore-health-ai-hack-1m-data-exposed.html",
+   "keywords": [
+    "suspected",
+    "singapore",
+    "exposed",
+    "health",
+    "group",
+    "data"
+   ],
+   "category": "Health",
+   "voice": "explainer",
+   "cluster": "05a87ba76a",
+   "style": "vivid_magazine|side_bar",
+   "sources": [
+    "Hindustan Times",
+    "SCMP"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T20:12:31+00:00"
   }
  ],
  "failed": {
@@ -882,9 +905,6 @@
   "bd0bafa5d9": 1798075645.711486,
   "52ae6c1370": 1798108021.7193608,
   "3a8e9b2d81": 1798121291.6427338,
-  "bd44a8032f": 1798054657.1785884,
-  "fad46b35dc": 1798055362.032817,
-  "57a1eabafc": 1798056078.710664,
   "ef9dff42c4": 1798056764.9583213,
   "62901504d8": 1798062329.7744415,
   "f8b3255289": 1798063562.907254,
@@ -927,7 +947,10 @@
   "895b85ca65": 1798133605.3705113,
   "cfb00f8058": 1798134622.8868957,
   "f10a5a0d9a": 1798138177.3451586,
-  "678a1776c7": 1798138708.4313726
+  "678a1776c7": 1798138708.4313726,
+  "a1a873f753": 1798141734.1794558,
+  "ac9647739f": 1798142328.8816903,
+  "17a49d8359": 1798142867.0953498
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1018,7 +1041,8 @@
   "982efd5474",
   "8a7e639bf0",
   "1077646156",
-  "62b7f8a683"
+  "62b7f8a683",
+  "efb8c98c45"
  ],
  "events": [
   {
@@ -1155,10 +1179,6 @@
   }
  ],
  "voices": [
-  "wire",
-  "narrative",
-  "qa",
-  "analytical",
   "explainer",
   "wire",
   "qa",
@@ -1166,14 +1186,17 @@
   "explainer",
   "narrative",
   "wire",
-  "qa"
+  "qa",
+  "analytical",
+  "narrative",
+  "wire",
+  "explainer"
  ],
  "stats": {
-  "runs": 67,
-  "posted": 34
+  "runs": 69,
+  "posted": 35
  },
  "styles": [
-  "cool_steel|bottom_fade",
   "cinematic|framed",
   "cool_steel|blur_matte",
   "vivid_magazine|side_bar",
@@ -1192,7 +1215,8 @@
   "natural|bottom_fade",
   "natural|corner_cut",
   "cinematic|full_bleed",
-  "natural|side_bar"
+  "natural|side_bar",
+  "vivid_magazine|side_bar"
  ],
  "seen": [
   "d92889b86d",
