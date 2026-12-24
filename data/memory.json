@@ -668,6 +668,35 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T05:16:09+00:00"
+  },
+  {
+   "title": "Trade Truce Extended: US and China Agree",
+   "url": "https://ycynews.blogspot.com/2026/12/trade-truce-extended-us-and-china-agree.html",
+   "keywords": [
+    "trade",
+    "truce",
+    "extend",
+    "china",
+    "month",
+    "six"
+   ],
+   "category": "Business",
+   "voice": "explainer",
+   "cluster": "d34b6e27f3",
+   "style": "warm_documentary|corner_cut",
+   "sources": [
+    "Al Jazeera",
+    "BBC",
+    "CBS News",
+    "CNBC",
+    "DW",
+    "France 24",
+    "Hindustan Times",
+    "Japan Times"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-24T06:03:24+00:00"
   }
  ],
  "failed": {
@@ -791,7 +820,8 @@
   "6c6f594c97",
   "675a61f899",
   "79724d4112",
-  "f24669fb9d"
+  "f24669fb9d",
+  "2745614145"
  ],
  "events": [
   {
@@ -920,7 +950,6 @@
   }
  ],
  "voices": [
-  "narrative",
   "qa",
   "explainer",
   "analytical",
@@ -931,14 +960,14 @@
   "explainer",
   "wire",
   "narrative",
-  "analytical"
+  "analytical",
+  "explainer"
  ],
  "stats": {
-  "runs": 51,
-  "posted": 26
+  "runs": 52,
+  "posted": 27
  },
  "styles": [
-  "cinematic|blur_matte",
   "vivid_magazine|side_bar",
   "natural|full_bleed",
   "natural|blur_matte",
@@ -957,7 +986,8 @@
   "vivid_magazine|framed",
   "warm_documentary|blur_matte",
   "natural|full_bleed",
-  "natural|framed"
+  "natural|framed",
+  "warm_documentary|corner_cut"
  ],
  "seen": [
   "d92889b86d",
@@ -974,6 +1004,8 @@
   "94f0249b6f",
   "a8e7dcfd55",
   "fae55cbed4",
-  "78e9ebc26b"
+  "78e9ebc26b",
+  "8f8b853302",
+  "f67ff6fce1"
  ]
 }
