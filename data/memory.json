@@ -850,6 +850,30 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T17:57:25+00:00"
+  },
+  {
+   "title": "Barry Rejected for Ipswich Town",
+   "url": "https://ycynews.blogspot.com/2026/12/barry-rejected-for-ipswich-town.html",
+   "keywords": [
+    "barry",
+    "ipswich",
+    "anthony",
+    "coach",
+    "england",
+    "head"
+   ],
+   "category": "Sports",
+   "voice": "qa",
+   "cluster": "7f3bda58e3",
+   "style": "natural|side_bar",
+   "sources": [
+    "BBC",
+    "Sky Sports",
+    "The Guardian"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T19:03:22+00:00"
   }
  ],
  "failed": {
@@ -901,7 +925,9 @@
   "3736c3ef02": 1798131907.3489752,
   "78edf65e93": 1798133079.165439,
   "895b85ca65": 1798133605.3705113,
-  "cfb00f8058": 1798134622.8868957
+  "cfb00f8058": 1798134622.8868957,
+  "f10a5a0d9a": 1798138177.3451586,
+  "678a1776c7": 1798138708.4313726
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -991,7 +1017,8 @@
   "1b61325dcb",
   "982efd5474",
   "8a7e639bf0",
-  "1077646156"
+  "1077646156",
+  "62b7f8a683"
  ],
  "events": [
   {
@@ -1128,9 +1155,6 @@
   }
  ],
  "voices": [
-  "narrative",
-  "qa",
-  "analytical",
   "wire",
   "narrative",
   "qa",
@@ -1139,14 +1163,16 @@
   "wire",
   "qa",
   "analytical",
-  "explainer"
+  "explainer",
+  "narrative",
+  "wire",
+  "qa"
  ],
  "stats": {
-  "runs": 66,
-  "posted": 33
+  "runs": 67,
+  "posted": 34
  },
  "styles": [
-  "mono_contrast|blur_matte",
   "cool_steel|bottom_fade",
   "cinematic|framed",
   "cool_steel|blur_matte",
@@ -1165,7 +1191,8 @@
   "cinematic|side_bar",
   "natural|bottom_fade",
   "natural|corner_cut",
-  "cinematic|full_bleed"
+  "cinematic|full_bleed",
+  "natural|side_bar"
  ],
  "seen": [
   "d92889b86d",
