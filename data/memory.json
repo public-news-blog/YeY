@@ -747,6 +747,35 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T08:07:23+00:00"
+  },
+  {
+   "title": "Clint Eastwood: Hollywood's Frugal Giant",
+   "url": "https://ycynews.blogspot.com/2026/12/clint-eastwood-hollywoods-frugal-giant.html",
+   "keywords": [
+    "eastwood",
+    "clint",
+    "hollywood",
+    "96",
+    "director",
+    "oscar"
+   ],
+   "category": "Entertainment",
+   "voice": "qa",
+   "cluster": "5e8d4b437f",
+   "style": "cinematic|side_bar",
+   "sources": [
+    "ABC News",
+    "Ars Technica",
+    "BBC",
+    "CBS News",
+    "Deadline",
+    "Hollywood Reporter",
+    "NBC News",
+    "New York Times"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-24T09:57:00+00:00"
   }
  ],
  "failed": {
@@ -788,7 +817,10 @@
   "7ca35df114": 1798085645.8932102,
   "844a90b3cf": 1798086753.4238238,
   "f9bc95a86f": 1798088666.2163444,
-  "89dd4a0740": 1798096127.8882594
+  "89dd4a0740": 1798096127.8882594,
+  "ec9f40a89b": 1798103333.1506832,
+  "947ceabe00": 1798104432.1173108,
+  "509fd1f477": 1798105245.0335329
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -874,7 +906,8 @@
   "f24669fb9d",
   "2745614145",
   "578448a21b",
-  "eb087d3fcb"
+  "eb087d3fcb",
+  "1b61325dcb"
  ],
  "events": [
   {
@@ -1003,10 +1036,6 @@
   }
  ],
  "voices": [
-  "narrative",
-  "wire",
-  "qa",
-  "analytical",
   "explainer",
   "wire",
   "narrative",
@@ -1014,14 +1043,17 @@
   "explainer",
   "qa",
   "narrative",
-  "wire"
+  "wire",
+  "explainer",
+  "analytical",
+  "narrative",
+  "qa"
  ],
  "stats": {
-  "runs": 54,
-  "posted": 29
+  "runs": 56,
+  "posted": 30
  },
  "styles": [
-  "natural|blur_matte",
   "cool_steel|full_bleed",
   "natural|framed",
   "warm_documentary|blur_matte",
@@ -1040,7 +1072,8 @@
   "natural|framed",
   "warm_documentary|corner_cut",
   "warm_documentary|bottom_fade",
-  "vivid_magazine|corner_cut"
+  "vivid_magazine|corner_cut",
+  "cinematic|side_bar"
  ],
  "seen": [
   "d92889b86d",
@@ -1059,6 +1092,10 @@
   "fae55cbed4",
   "78e9ebc26b",
   "8f8b853302",
-  "f67ff6fce1"
+  "f67ff6fce1",
+  "e4e045840a",
+  "6e49f45eae",
+  "8cd54a37f8",
+  "17f25f46cf"
  ]
 }
