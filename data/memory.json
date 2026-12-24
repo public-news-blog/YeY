@@ -826,6 +826,30 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T14:40:56+00:00"
+  },
+  {
+   "title": "Rare Earth Export Ban Plan",
+   "url": "https://ycynews.blogspot.com/2026/12/rare-earth-export-ban-plan.html",
+   "keywords": [
+    "china",
+    "rare",
+    "chip",
+    "earth",
+    "export",
+    "ban"
+   ],
+   "category": "Technology",
+   "voice": "explainer",
+   "cluster": "89dd4a0740",
+   "style": "cinematic|full_bleed",
+   "sources": [
+    "CNBC",
+    "OilPrice",
+    "The Guardian"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-24T17:57:25+00:00"
   }
  ],
  "failed": {
@@ -876,7 +900,8 @@
   "e25d392720": 1798130638.2571378,
   "3736c3ef02": 1798131907.3489752,
   "78edf65e93": 1798133079.165439,
-  "895b85ca65": 1798133605.3705113
+  "895b85ca65": 1798133605.3705113,
+  "cfb00f8058": 1798134622.8868957
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -965,7 +990,8 @@
   "eb087d3fcb",
   "1b61325dcb",
   "982efd5474",
-  "8a7e639bf0"
+  "8a7e639bf0",
+  "1077646156"
  ],
  "events": [
   {
@@ -1102,8 +1128,6 @@
   }
  ],
  "voices": [
-  "explainer",
-  "wire",
   "narrative",
   "qa",
   "analytical",
@@ -1113,14 +1137,15 @@
   "analytical",
   "explainer",
   "wire",
-  "qa"
+  "qa",
+  "analytical",
+  "explainer"
  ],
  "stats": {
-  "runs": 65,
-  "posted": 32
+  "runs": 66,
+  "posted": 33
  },
  "styles": [
-  "warm_documentary|blur_matte",
   "mono_contrast|blur_matte",
   "cool_steel|bottom_fade",
   "cinematic|framed",
@@ -1139,7 +1164,8 @@
   "vivid_magazine|corner_cut",
   "cinematic|side_bar",
   "natural|bottom_fade",
-  "natural|corner_cut"
+  "natural|corner_cut",
+  "cinematic|full_bleed"
  ],
  "seen": [
   "d92889b86d",
