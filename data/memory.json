@@ -1102,22 +1102,41 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-25T17:10:44+00:00"
+  },
+  {
+   "title": "Serbia Blasts: Trump Questions Russian Involvement",
+   "url": "https://ycynews.blogspot.com/2026/12/serbia-blasts-trump-questions-russian.html",
+   "keywords": [
+    "serbia",
+    "blast",
+    "russia",
+    "question",
+    "trump",
+    "behind"
+   ],
+   "category": "Politics",
+   "voice": "narrative",
+   "cluster": "0a494f4581",
+   "style": "natural|bottom_fade",
+   "sources": [
+    "NBC News",
+    "New York Times",
+    "SCMP",
+    "Straits Times",
+    "The Hill"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-25T22:06:43+00:00"
   }
  ],
  "failed": {
   "3a8e9b2d81": 1798159000.0631857,
   "7ca35df114": 1798175200.916897,
   "3736c3ef02": 1798161031.8649616,
-  "78edf65e93": 1798133079.165439,
-  "895b85ca65": 1798133605.3705113,
-  "cfb00f8058": 1798134622.8868957,
   "f10a5a0d9a": 1798164345.4317825,
   "678a1776c7": 1798165275.3709667,
-  "a1a873f753": 1798141734.1794558,
   "ac9647739f": 1798168009.9258704,
-  "17a49d8359": 1798142867.0953498,
-  "5802bba5eb": 1798146106.989486,
-  "c00adb1cd3": 1798147217.1827683,
   "09199f08df": 1798172385.6367328,
   "fb772f803f": 1798153133.7295914,
   "01047e8f2f": 1798156592.2083814,
@@ -1127,11 +1146,12 @@
   "aaa2dbe192": 1798169488.550116,
   "6208afcc03": 1798170640.9186563,
   "1e6106dd20": 1798172932.9121711,
-  "56efdb46be": 1798173519.5156426,
+  "56efdb46be": 1798235150.3379846,
   "cc92e6d49d": 1798216658.5514083,
   "0edd3e8bb0": 1798174699.7675917,
   "58fedcab72": 1798217412.9280815,
-  "fdb07cc912": 1798218146.8056722
+  "fdb07cc912": 1798218146.8056722,
+  "15af499f07": 1798233958.398902
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1231,7 +1251,8 @@
   "0bd7ffbcb8",
   "07072971e1",
   "facb6068c7",
-  "fcaf417640"
+  "fcaf417640",
+  "7558b5f751"
  ],
  "events": [
   {
@@ -1368,9 +1389,6 @@
   }
  ],
  "voices": [
-  "wire",
-  "qa",
-  "analytical",
   "narrative",
   "wire",
   "qa",
@@ -1379,14 +1397,16 @@
   "wire",
   "qa",
   "narrative",
-  "analytical"
+  "analytical",
+  "wire",
+  "explainer",
+  "narrative"
  ],
  "stats": {
-  "runs": 83,
-  "posted": 43
+  "runs": 84,
+  "posted": 44
  },
  "styles": [
-  "warm_documentary|blur_matte",
   "natural|full_bleed",
   "natural|framed",
   "warm_documentary|corner_cut",
@@ -1405,7 +1425,8 @@
   "natural|framed",
   "cool_steel|full_bleed",
   "natural|corner_cut",
-  "cinematic|side_bar"
+  "cinematic|side_bar",
+  "natural|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
