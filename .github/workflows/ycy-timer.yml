@@ -22,24 +22,41 @@ jobs:
     timeout-minutes: 355
     env:
       GH_TOKEN: ${{ github.token }}
-      INTERVAL_MINUTES: 60     # one post every 60 minutes; change this number
     steps:
       - uses: actions/checkout@v4
 
-      - name: Watch the clock and start the brain at every interval
+      - name: Publish every post that is due, even if its time has passed
         run: |
+          last=0
           end=$(( $(date +%s) + 20400 ))     # about 5h40m, then hand over
           while [ "$(date +%s)" -lt "$end" ]; do
-            info=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow ycy-brain.yml --limit 10 --json status,createdAt -q '"\([.[] | select(.status != "completed")] | length) \(.[0].createdAt // "1970-01-01T00:00:00Z")"' || echo "unknown unknown")
-            read -r busy started <<< "$info"
-            if [ "$busy" = "0" ]; then
-              ago=$(( ($(date +%s) - $(date -d "$started" +%s)) / 60 ))
-              echo "$(date -u '+%H:%M UTC') brain is free, last start ${ago} min ago"
-              if [ "$ago" -ge "$INTERVAL_MINUTES" ]; then
-                gh workflow run ycy-brain.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f auto=true -f force=true -f posts=1 -f dry_run=false && echo "brain started"
+            git fetch -q --depth 1 origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD || echo "could not refresh"
+
+            # owed = posts whose time has come (plus yesterday's missed ones) minus posts done
+            owed=$(python3 - <<'PY' || echo "error"
+          import datetime as dt
+          from brain import chief, config
+          from brain.memory import Memory
+          from brain.util import utcnow
+
+          now = utcnow()
+          today = now.astimezone(config.TIMEZONE).date()
+          yesterday = today - dt.timedelta(days=1)
+          done = [dt.datetime.fromisoformat(p["ts"]).astimezone(config.TIMEZONE).date()
+                  for p in Memory.load().d["posts"] if p.get("ts") and not p.get("manual")]
+          missed = max(0, config.daily_quota(yesterday.isoformat()) - done.count(yesterday))
+          print(max(0, missed + chief.due_now(now) - done.count(today)))
+          PY
+            )
+            busy=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow ycy-brain.yml --limit 10 --json status -q '[.[] | select(.status != "completed")] | length' || echo "unknown")
+            echo "$(date -u '+%H:%M UTC') posts owed=$owed busy=$busy"
+
+            now=$(date +%s)
+            if [[ "$owed" =~ ^[1-9][0-9]*$ ]] && [ "$busy" = "0" ] && [ $(( now - last )) -ge 1800 ]; then
+              if gh workflow run ycy-brain.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f auto=true -f force=true -f posts=1 -f dry_run=false; then
+                last=$now
+                echo "brain started"
               fi
-            else
-              echo "$(date -u '+%H:%M UTC') brain busy=$busy"
             fi
             sleep 300
           done
