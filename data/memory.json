@@ -974,20 +974,41 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-24T23:16:51+00:00"
+  },
+  {
+   "title": "Meta Glasses Ban: Dutch Court Ruling",
+   "url": "https://ycynews.blogspot.com/2026/12/meta-glasses-ban-dutch-court-ruling.html",
+   "keywords": [
+    "glasse",
+    "meta",
+    "smart",
+    "dutch",
+    "privacy",
+    "court"
+   ],
+   "category": "Technology",
+   "voice": "qa",
+   "cluster": "f96a8fa89e",
+   "style": "cool_steel|side_bar",
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "BBC",
+    "DW",
+    "Engadget",
+    "Japan Times",
+    "SCMP",
+    "Straits Times"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-25T01:25:47+00:00"
   }
  ],
  "failed": {
-  "98faa31bfc": 1798071306.2681246,
-  "5e8d4b437f": 1798072168.743063,
   "bd0bafa5d9": 1798075645.711486,
   "52ae6c1370": 1798108021.7193608,
-  "3a8e9b2d81": 1798121291.6427338,
-  "a53f4d9086": 1798072781.7098713,
-  "8c307fc7e1": 1798073258.7397792,
-  "aa7ae612e5": 1798073760.131752,
-  "20e9dcefc3": 1798074201.2722657,
-  "38f29bccdb": 1798074710.335882,
-  "9f553ecd3d": 1798075079.8024523,
+  "3a8e9b2d81": 1798159000.0631857,
   "8cac7d4b48": 1798077134.2312722,
   "2485708307": 1798078090.1466355,
   "edf9e2abfd": 1798081099.4312942,
@@ -1014,7 +1035,7 @@
   "0ac14e2061": 1798128435.3294606,
   "a2c0bc08a1": 1798129432.0909886,
   "e25d392720": 1798130638.2571378,
-  "3736c3ef02": 1798131907.3489752,
+  "3736c3ef02": 1798161031.8649616,
   "78edf65e93": 1798133079.165439,
   "895b85ca65": 1798133605.3705113,
   "cfb00f8058": 1798134622.8868957,
@@ -1026,7 +1047,10 @@
   "5802bba5eb": 1798146106.989486,
   "c00adb1cd3": 1798147217.1827683,
   "09199f08df": 1798149112.6993017,
-  "fb772f803f": 1798153133.7295914
+  "fb772f803f": 1798153133.7295914,
+  "01047e8f2f": 1798156592.2083814,
+  "42aab7b4a0": 1798157900.638432,
+  "f9a42c2f67": 1798160043.5383286
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1121,7 +1145,8 @@
   "efb8c98c45",
   "6241c25e87",
   "b366c595a5",
-  "83f96c08ef"
+  "83f96c08ef",
+  "bb43ee1dc5"
  ],
  "events": [
   {
@@ -1258,25 +1283,24 @@
   }
  ],
  "voices": [
-  "qa",
   "analytical",
-  "narrative",
   "wire",
-  "explainer",
+  "narrative",
   "qa",
   "analytical",
   "wire",
   "narrative",
   "qa",
   "analytical",
-  "wire"
+  "wire",
+  "narrative",
+  "qa"
  ],
  "stats": {
-  "runs": 72,
-  "posted": 38
+  "runs": 74,
+  "posted": 39
  },
  "styles": [
-  "cinematic|blur_matte",
   "cinematic|side_bar",
   "cinematic|bottom_fade",
   "natural|bottom_fade",
@@ -1295,7 +1319,8 @@
   "vivid_magazine|side_bar",
   "cool_steel|framed",
   "natural|full_bleed",
-  "vivid_magazine|corner_cut"
+  "vivid_magazine|corner_cut",
+  "cool_steel|side_bar"
  ],
  "seen": [
   "d92889b86d",
@@ -1321,6 +1346,8 @@
   "17f25f46cf",
   "0375e8e9e5",
   "237fc442ac",
-  "d2c73a5284"
+  "d2c73a5284",
+  "ce14e68629",
+  "7afd40e167"
  ]
 }
