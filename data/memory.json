@@ -1027,12 +1027,34 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-25T02:36:17+00:00"
+  },
+  {
+   "title": "Yule Log Celebrates 60 Years on TV",
+   "url": "https://ycynews.blogspot.com/2026/12/yule-log-celebrates-60-years-on-tv.html",
+   "keywords": [
+    "yule",
+    "log",
+    "tv-themed",
+    "stream",
+    "logs",
+    "original"
+   ],
+   "category": "Entertainment",
+   "voice": "wire",
+   "cluster": "481d1c5cee",
+   "style": "cool_steel|full_bleed",
+   "sources": [
+    "Deadline",
+    "Hollywood Reporter"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-25T04:02:02+00:00"
   }
  ],
  "failed": {
   "52ae6c1370": 1798108021.7193608,
   "3a8e9b2d81": 1798159000.0631857,
-  "edf9e2abfd": 1798081099.4312942,
   "9721332f5f": 1798109538.6902525,
   "bfb051a937": 1798109158.0202873,
   "7ca35df114": 1798108567.7756078,
@@ -1063,7 +1085,7 @@
   "f10a5a0d9a": 1798164345.4317825,
   "678a1776c7": 1798165275.3709667,
   "a1a873f753": 1798141734.1794558,
-  "ac9647739f": 1798142328.8816903,
+  "ac9647739f": 1798168009.9258704,
   "17a49d8359": 1798142867.0953498,
   "5802bba5eb": 1798146106.989486,
   "c00adb1cd3": 1798147217.1827683,
@@ -1072,7 +1094,9 @@
   "01047e8f2f": 1798156592.2083814,
   "42aab7b4a0": 1798157900.638432,
   "f9a42c2f67": 1798160043.5383286,
-  "139fba8eaf": 1798163367.8376877
+  "139fba8eaf": 1798163367.8376877,
+  "aaa2dbe192": 1798169488.550116,
+  "6208afcc03": 1798170640.9186563
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1169,7 +1193,8 @@
   "b366c595a5",
   "83f96c08ef",
   "bb43ee1dc5",
-  "0bd7ffbcb8"
+  "0bd7ffbcb8",
+  "07072971e1"
  ],
  "events": [
   {
@@ -1310,21 +1335,20 @@
   "wire",
   "narrative",
   "qa",
-  "analytical",
-  "wire",
-  "narrative",
-  "qa",
   "explainer",
   "analytical",
   "narrative",
+  "wire",
+  "qa",
+  "analytical",
+  "explainer",
   "wire"
  ],
  "stats": {
-  "runs": 76,
-  "posted": 40
+  "runs": 78,
+  "posted": 41
  },
  "styles": [
-  "cinematic|bottom_fade",
   "natural|bottom_fade",
   "vivid_magazine|framed",
   "warm_documentary|blur_matte",
@@ -1343,7 +1367,8 @@
   "natural|full_bleed",
   "vivid_magazine|corner_cut",
   "cool_steel|side_bar",
-  "natural|framed"
+  "natural|framed",
+  "cool_steel|full_bleed"
  ],
  "seen": [
   "d92889b86d",
