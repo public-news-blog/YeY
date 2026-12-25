@@ -1050,6 +1050,29 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-25T04:02:02+00:00"
+  },
+  {
+   "title": "California Flooding Alert: King Tides & Cold Snap",
+   "url": "https://ycynews.blogspot.com/2026/12/california-flooding-alert-king-tides.html",
+   "keywords": [
+    "bay",
+    "california",
+    "area",
+    "tide",
+    "flooding",
+    "hits"
+   ],
+   "category": "Environment",
+   "voice": "analytical",
+   "cluster": "6870a98661",
+   "style": "natural|corner_cut",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-25T05:14:08+00:00"
   }
  ],
  "failed": {
@@ -1057,8 +1080,7 @@
   "3a8e9b2d81": 1798159000.0631857,
   "9721332f5f": 1798109538.6902525,
   "bfb051a937": 1798109158.0202873,
-  "7ca35df114": 1798108567.7756078,
-  "844a90b3cf": 1798086753.4238238,
+  "7ca35df114": 1798175200.916897,
   "f9bc95a86f": 1798115566.7028868,
   "89dd4a0740": 1798096127.8882594,
   "ec9f40a89b": 1798103333.1506832,
@@ -1089,14 +1111,18 @@
   "17a49d8359": 1798142867.0953498,
   "5802bba5eb": 1798146106.989486,
   "c00adb1cd3": 1798147217.1827683,
-  "09199f08df": 1798149112.6993017,
+  "09199f08df": 1798172385.6367328,
   "fb772f803f": 1798153133.7295914,
   "01047e8f2f": 1798156592.2083814,
   "42aab7b4a0": 1798157900.638432,
   "f9a42c2f67": 1798160043.5383286,
   "139fba8eaf": 1798163367.8376877,
   "aaa2dbe192": 1798169488.550116,
-  "6208afcc03": 1798170640.9186563
+  "6208afcc03": 1798170640.9186563,
+  "1e6106dd20": 1798172932.9121711,
+  "56efdb46be": 1798173519.5156426,
+  "cc92e6d49d": 1798174096.9522138,
+  "0edd3e8bb0": 1798174699.7675917
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1194,7 +1220,8 @@
   "83f96c08ef",
   "bb43ee1dc5",
   "0bd7ffbcb8",
-  "07072971e1"
+  "07072971e1",
+  "facb6068c7"
  ],
  "events": [
   {
@@ -1331,25 +1358,24 @@
   }
  ],
  "voices": [
-  "analytical",
-  "wire",
-  "narrative",
-  "qa",
-  "explainer",
-  "analytical",
-  "narrative",
   "wire",
   "qa",
   "analytical",
   "explainer",
-  "wire"
+  "wire",
+  "qa",
+  "analytical",
+  "narrative",
+  "wire",
+  "qa",
+  "explainer",
+  "analytical"
  ],
  "stats": {
-  "runs": 78,
-  "posted": 41
+  "runs": 81,
+  "posted": 42
  },
  "styles": [
-  "natural|bottom_fade",
   "vivid_magazine|framed",
   "warm_documentary|blur_matte",
   "natural|full_bleed",
@@ -1368,7 +1394,8 @@
   "vivid_magazine|corner_cut",
   "cool_steel|side_bar",
   "natural|framed",
-  "cool_steel|full_bleed"
+  "cool_steel|full_bleed",
+  "natural|corner_cut"
  ],
  "seen": [
   "d92889b86d",
@@ -1396,6 +1423,7 @@
   "237fc442ac",
   "d2c73a5284",
   "ce14e68629",
-  "7afd40e167"
+  "7afd40e167",
+  "178e8cf041"
  ]
 }
