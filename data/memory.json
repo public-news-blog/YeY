@@ -1073,33 +1073,40 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-25T05:14:08+00:00"
+  },
+  {
+   "title": "Norad Santa Tracker: A Cold War Legacy",
+   "url": "https://ycynews.blogspot.com/2026/12/norad-santa-tracker-cold-war-legacy.html",
+   "keywords": [
+    "santa",
+    "norad",
+    "tracker",
+    "call",
+    "trump",
+    "christma"
+   ],
+   "category": "World",
+   "voice": "analytical",
+   "cluster": "3ad6ed8aee",
+   "style": "cinematic|side_bar",
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "BBC",
+    "CBS News",
+    "Euronews",
+    "NBC News",
+    "The Hill",
+    "The Independent"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-25T17:10:44+00:00"
   }
  ],
  "failed": {
-  "52ae6c1370": 1798108021.7193608,
   "3a8e9b2d81": 1798159000.0631857,
-  "9721332f5f": 1798109538.6902525,
-  "bfb051a937": 1798109158.0202873,
   "7ca35df114": 1798175200.916897,
-  "f9bc95a86f": 1798115566.7028868,
-  "89dd4a0740": 1798096127.8882594,
-  "ec9f40a89b": 1798103333.1506832,
-  "947ceabe00": 1798104432.1173108,
-  "509fd1f477": 1798105245.0335329,
-  "5da1939af5": 1798107116.0472662,
-  "309d1c37f3": 1798107518.3283572,
-  "1b680e2ad4": 1798110087.5213296,
-  "cb0bc17d6b": 1798116490.471268,
-  "f6d5711427": 1798117821.4765797,
-  "ae91323d72": 1798118900.0308418,
-  "e76998858b": 1798120103.1552522,
-  "61e256a909": 1798122293.2417538,
-  "2e3c3219e2": 1798125196.3977365,
-  "1a705144fd": 1798126366.228165,
-  "9e0df407c4": 1798127427.3447258,
-  "0ac14e2061": 1798128435.3294606,
-  "a2c0bc08a1": 1798129432.0909886,
-  "e25d392720": 1798130638.2571378,
   "3736c3ef02": 1798161031.8649616,
   "78edf65e93": 1798133079.165439,
   "895b85ca65": 1798133605.3705113,
@@ -1121,8 +1128,10 @@
   "6208afcc03": 1798170640.9186563,
   "1e6106dd20": 1798172932.9121711,
   "56efdb46be": 1798173519.5156426,
-  "cc92e6d49d": 1798174096.9522138,
-  "0edd3e8bb0": 1798174699.7675917
+  "cc92e6d49d": 1798216658.5514083,
+  "0edd3e8bb0": 1798174699.7675917,
+  "58fedcab72": 1798217412.9280815,
+  "fdb07cc912": 1798218146.8056722
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1221,7 +1230,8 @@
   "bb43ee1dc5",
   "0bd7ffbcb8",
   "07072971e1",
-  "facb6068c7"
+  "facb6068c7",
+  "fcaf417640"
  ],
  "events": [
   {
@@ -1361,22 +1371,21 @@
   "wire",
   "qa",
   "analytical",
-  "explainer",
-  "wire",
-  "qa",
-  "analytical",
   "narrative",
   "wire",
   "qa",
   "explainer",
+  "analytical",
+  "wire",
+  "qa",
+  "narrative",
   "analytical"
  ],
  "stats": {
-  "runs": 81,
-  "posted": 42
+  "runs": 83,
+  "posted": 43
  },
  "styles": [
-  "vivid_magazine|framed",
   "warm_documentary|blur_matte",
   "natural|full_bleed",
   "natural|framed",
@@ -1395,7 +1404,8 @@
   "cool_steel|side_bar",
   "natural|framed",
   "cool_steel|full_bleed",
-  "natural|corner_cut"
+  "natural|corner_cut",
+  "cinematic|side_bar"
  ],
  "seen": [
   "d92889b86d",
@@ -1424,6 +1434,13 @@
   "d2c73a5284",
   "ce14e68629",
   "7afd40e167",
-  "178e8cf041"
+  "178e8cf041",
+  "56901de3ba",
+  "9902232f56",
+  "d95f87770f",
+  "e233502941",
+  "ac6ce911bb",
+  "a078682608",
+  "41aba23c43"
  ]
 }
