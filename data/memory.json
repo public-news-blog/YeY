@@ -1206,11 +1206,33 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-26T20:42:35+00:00"
+  },
+  {
+   "title": "Israeli Protests Escalate Amid Arrests",
+   "url": "https://ycynews.blogspot.com/2026/12/israeli-protests-escalate-amid-arrests.html",
+   "keywords": [
+    "anti-government",
+    "protest",
+    "violent",
+    "incitement",
+    "israel",
+    "israeli"
+   ],
+   "category": "Politics",
+   "voice": "analytical",
+   "cluster": "0287ac7644",
+   "style": "natural|bottom_fade",
+   "sources": [
+    "New York Times",
+    "SCMP",
+    "The Hindu"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-26T22:06:41+00:00"
   }
  ],
  "failed": {
-  "56efdb46be": 1798235150.3379846,
-  "15af499f07": 1798233958.398902,
   "af0b3ab1eb": 1798251171.0481071,
   "413517bc80": 1798252206.5846052,
   "5e9742e057": 1798285681.67221,
@@ -1230,7 +1252,10 @@
   "24c443ebd9": 1798313537.2438571,
   "afdf239681": 1798314527.1568463,
   "4971c5b55c": 1798315600.2644954,
-  "f2d16579df": 1798316811.6140842
+  "f2d16579df": 1798316811.6140842,
+  "d668f318a4": 1798320213.1772342,
+  "91dfcb8f07": 1798321017.6438625,
+  "b6b6b8351a": 1798321819.0502949
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1334,7 +1359,8 @@
   "7558b5f751",
   "fba8e4e0fb",
   "c9b6465ca4",
-  "9a39d7f301"
+  "9a39d7f301",
+  "2e83c06d13"
  ],
  "events": [
   {
@@ -1475,25 +1501,24 @@
   }
  ],
  "voices": [
+  "wire",
   "qa",
   "explainer",
   "narrative",
+  "wire",
+  "qa",
+  "explainer",
   "analytical",
-  "wire",
-  "qa",
-  "explainer",
   "narrative",
   "wire",
-  "qa",
   "explainer",
   "analytical"
  ],
  "stats": {
-  "runs": 92,
-  "posted": 47
+  "runs": 94,
+  "posted": 48
  },
  "styles": [
-  "warm_documentary|bottom_fade",
   "vivid_magazine|corner_cut",
   "cinematic|side_bar",
   "natural|bottom_fade",
@@ -1512,7 +1537,8 @@
   "natural|bottom_fade",
   "cool_steel|bottom_fade",
   "natural|side_bar",
-  "natural|full_bleed"
+  "natural|full_bleed",
+  "natural|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
