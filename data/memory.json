@@ -1177,6 +1177,35 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-26T12:01:53+00:00"
+  },
+  {
+   "title": "Brazil Christmas Day Retirement Home Fire",
+   "url": "https://ycynews.blogspot.com/2026/12/brazil-christmas-day-retirement-home.html",
+   "keywords": [
+    "fire",
+    "retirement",
+    "14",
+    "brazil",
+    "home",
+    "least"
+   ],
+   "category": "World",
+   "voice": "analytical",
+   "cluster": "8597c5a4ba",
+   "style": "natural|full_bleed",
+   "sources": [
+    "ABC News",
+    "BBC",
+    "DW",
+    "SCMP",
+    "Straits Times",
+    "The Guardian",
+    "The Hindu",
+    "The Independent"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-26T20:42:35+00:00"
   }
  ],
  "failed": {
@@ -1193,7 +1222,15 @@
   "f7d21a6846": 1798305725.0664647,
   "200d8a6d2b": 1798306275.2844536,
   "0dd7eb942f": 1798306897.8803155,
-  "2baeb9f9a1": 1798307606.5549865
+  "2baeb9f9a1": 1798307606.5549865,
+  "49b42f0437": 1798308797.1980214,
+  "ad67ed2843": 1798310182.6938198,
+  "7be50f31f2": 1798311250.3865638,
+  "b5ba757a48": 1798312632.1050987,
+  "24c443ebd9": 1798313537.2438571,
+  "afdf239681": 1798314527.1568463,
+  "4971c5b55c": 1798315600.2644954,
+  "f2d16579df": 1798316811.6140842
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1296,7 +1333,8 @@
   "fcaf417640",
   "7558b5f751",
   "fba8e4e0fb",
-  "c9b6465ca4"
+  "c9b6465ca4",
+  "9a39d7f301"
  ],
  "events": [
   {
@@ -1437,25 +1475,24 @@
   }
  ],
  "voices": [
-  "analytical",
-  "narrative",
+  "qa",
   "explainer",
+  "narrative",
+  "analytical",
   "wire",
-  "analytical",
   "qa",
   "explainer",
   "narrative",
-  "analytical",
+  "wire",
   "qa",
   "explainer",
-  "narrative"
+  "analytical"
  ],
  "stats": {
-  "runs": 89,
-  "posted": 46
+  "runs": 92,
+  "posted": 47
  },
  "styles": [
-  "warm_documentary|corner_cut",
   "warm_documentary|bottom_fade",
   "vivid_magazine|corner_cut",
   "cinematic|side_bar",
@@ -1474,7 +1511,8 @@
   "cinematic|side_bar",
   "natural|bottom_fade",
   "cool_steel|bottom_fade",
-  "natural|side_bar"
+  "natural|side_bar",
+  "natural|full_bleed"
  ],
  "seen": [
   "d92889b86d",
