@@ -1128,21 +1128,36 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-25T22:06:43+00:00"
+  },
+  {
+   "title": "AI Oversight Urged Amid Advancements",
+   "url": "https://ycynews.blogspot.com/2026/12/ai-oversight-urged-amid-advancements.html",
+   "keywords": [
+    "altman",
+    "federal",
+    "oversight",
+    "reached",
+    "stronger",
+    "turning"
+   ],
+   "category": "Technology",
+   "voice": "analytical",
+   "cluster": "53f6f38c1f",
+   "style": "cool_steel|bottom_fade",
+   "sources": [
+    "ABC News",
+    "The Hindu",
+    "Times of India"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-26T02:39:05+00:00"
   }
  ],
  "failed": {
-  "3a8e9b2d81": 1798159000.0631857,
   "7ca35df114": 1798175200.916897,
-  "3736c3ef02": 1798161031.8649616,
-  "f10a5a0d9a": 1798164345.4317825,
-  "678a1776c7": 1798165275.3709667,
   "ac9647739f": 1798168009.9258704,
   "09199f08df": 1798172385.6367328,
-  "fb772f803f": 1798153133.7295914,
-  "01047e8f2f": 1798156592.2083814,
-  "42aab7b4a0": 1798157900.638432,
-  "f9a42c2f67": 1798160043.5383286,
-  "139fba8eaf": 1798163367.8376877,
   "aaa2dbe192": 1798169488.550116,
   "6208afcc03": 1798170640.9186563,
   "1e6106dd20": 1798172932.9121711,
@@ -1151,7 +1166,9 @@
   "0edd3e8bb0": 1798174699.7675917,
   "58fedcab72": 1798217412.9280815,
   "fdb07cc912": 1798218146.8056722,
-  "15af499f07": 1798233958.398902
+  "15af499f07": 1798233958.398902,
+  "af0b3ab1eb": 1798251171.0481071,
+  "413517bc80": 1798252206.5846052
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1252,7 +1269,8 @@
   "07072971e1",
   "facb6068c7",
   "fcaf417640",
-  "7558b5f751"
+  "7558b5f751",
+  "fba8e4e0fb"
  ],
  "events": [
   {
@@ -1389,9 +1407,6 @@
   }
  ],
  "voices": [
-  "narrative",
-  "wire",
-  "qa",
   "explainer",
   "analytical",
   "wire",
@@ -1400,14 +1415,16 @@
   "analytical",
   "wire",
   "explainer",
-  "narrative"
+  "narrative",
+  "qa",
+  "wire",
+  "analytical"
  ],
  "stats": {
-  "runs": 84,
-  "posted": 44
+  "runs": 85,
+  "posted": 45
  },
  "styles": [
-  "natural|full_bleed",
   "natural|framed",
   "warm_documentary|corner_cut",
   "warm_documentary|bottom_fade",
@@ -1426,7 +1443,8 @@
   "cool_steel|full_bleed",
   "natural|corner_cut",
   "cinematic|side_bar",
-  "natural|bottom_fade"
+  "natural|bottom_fade",
+  "cool_steel|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
