@@ -1152,23 +1152,42 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-26T02:39:05+00:00"
+  },
+  {
+   "title": "Jake Paul Defeated In Dubai Boxing Match",
+   "url": "https://ycynews.blogspot.com/2026/12/jake-paul-defeated-in-dubai-boxing-match.html",
+   "keywords": [
+    "paul",
+    "jake",
+    "ksi",
+    "doumbe",
+    "knockout",
+    "loss"
+   ],
+   "category": "Sports",
+   "voice": "explainer",
+   "cluster": "c67e7c48e3",
+   "style": "natural|side_bar",
+   "sources": [
+    "BBC",
+    "Sky Sports",
+    "The Guardian",
+    "Times of India"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-26T12:01:53+00:00"
   }
  ],
  "failed": {
-  "7ca35df114": 1798175200.916897,
-  "ac9647739f": 1798168009.9258704,
-  "09199f08df": 1798172385.6367328,
-  "aaa2dbe192": 1798169488.550116,
-  "6208afcc03": 1798170640.9186563,
-  "1e6106dd20": 1798172932.9121711,
   "56efdb46be": 1798235150.3379846,
   "cc92e6d49d": 1798216658.5514083,
-  "0edd3e8bb0": 1798174699.7675917,
   "58fedcab72": 1798217412.9280815,
   "fdb07cc912": 1798218146.8056722,
   "15af499f07": 1798233958.398902,
   "af0b3ab1eb": 1798251171.0481071,
-  "413517bc80": 1798252206.5846052
+  "413517bc80": 1798252206.5846052,
+  "5e9742e057": 1798285681.67221
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1270,7 +1289,8 @@
   "facb6068c7",
   "fcaf417640",
   "7558b5f751",
-  "fba8e4e0fb"
+  "fba8e4e0fb",
+  "c9b6465ca4"
  ],
  "events": [
   {
@@ -1407,8 +1427,6 @@
   }
  ],
  "voices": [
-  "explainer",
-  "analytical",
   "wire",
   "qa",
   "narrative",
@@ -1418,14 +1436,15 @@
   "narrative",
   "qa",
   "wire",
-  "analytical"
+  "analytical",
+  "narrative",
+  "explainer"
  ],
  "stats": {
-  "runs": 85,
-  "posted": 45
+  "runs": 86,
+  "posted": 46
  },
  "styles": [
-  "natural|framed",
   "warm_documentary|corner_cut",
   "warm_documentary|bottom_fade",
   "vivid_magazine|corner_cut",
@@ -1444,7 +1463,8 @@
   "natural|corner_cut",
   "cinematic|side_bar",
   "natural|bottom_fade",
-  "cool_steel|bottom_fade"
+  "cool_steel|bottom_fade",
+  "natural|side_bar"
  ],
  "seen": [
   "d92889b86d",
