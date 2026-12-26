@@ -1181,13 +1181,19 @@
  ],
  "failed": {
   "56efdb46be": 1798235150.3379846,
-  "cc92e6d49d": 1798216658.5514083,
-  "58fedcab72": 1798217412.9280815,
-  "fdb07cc912": 1798218146.8056722,
   "15af499f07": 1798233958.398902,
   "af0b3ab1eb": 1798251171.0481071,
   "413517bc80": 1798252206.5846052,
-  "5e9742e057": 1798285681.67221
+  "5e9742e057": 1798285681.67221,
+  "9ad02017c8": 1798302742.917966,
+  "be118847a3": 1798303276.3884892,
+  "90a8778f32": 1798303624.8220634,
+  "9c410328c9": 1798304178.216874,
+  "b29a1ac0da": 1798305067.3964715,
+  "f7d21a6846": 1798305725.0664647,
+  "200d8a6d2b": 1798306275.2844536,
+  "0dd7eb942f": 1798306897.8803155,
+  "2baeb9f9a1": 1798307606.5549865
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1424,24 +1430,28 @@
   {
    "t": "2026-12-24T17:33:25+00:00",
    "m": "writer failed: plan invalid"
+  },
+  {
+   "t": "2026-12-26T16:59:34+00:00",
+   "m": "writer failed: 'int' object is not iterable"
   }
  ],
  "voices": [
-  "wire",
-  "qa",
-  "narrative",
   "analytical",
+  "narrative",
+  "explainer",
   "wire",
+  "analytical",
+  "qa",
   "explainer",
   "narrative",
-  "qa",
-  "wire",
   "analytical",
-  "narrative",
-  "explainer"
+  "qa",
+  "explainer",
+  "narrative"
  ],
  "stats": {
-  "runs": 86,
+  "runs": 89,
   "posted": 46
  },
  "styles": [
