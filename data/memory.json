@@ -1255,14 +1255,36 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-27T02:12:24+00:00"
+  },
+  {
+   "title": "Australia vs NZ: Carey's Injury Rocks Test",
+   "url": "https://ycynews.blogspot.com/2026/12/australia-vs-nz-careys-injury-rocks-test.html",
+   "keywords": [
+    "australia",
+    "test",
+    "third",
+    "zealand",
+    "carey",
+    "late"
+   ],
+   "category": "Sports",
+   "voice": "qa",
+   "cluster": "96bf9b183f",
+   "style": "cinematic|blur_matte",
+   "sources": [
+    "BBC",
+    "Sky Sports",
+    "The Guardian"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-27T13:20:24+00:00"
   }
  ],
  "failed": {
-  "413517bc80": 1798252206.5846052,
-  "5e9742e057": 1798285681.67221,
   "9ad02017c8": 1798302742.917966,
   "be118847a3": 1798303276.3884892,
-  "90a8778f32": 1798303624.8220634,
+  "90a8778f32": 1798376925.8133335,
   "9c410328c9": 1798304178.216874,
   "b29a1ac0da": 1798305067.3964715,
   "f7d21a6846": 1798305725.0664647,
@@ -1279,7 +1301,12 @@
   "f2d16579df": 1798316811.6140842,
   "d668f318a4": 1798320213.1772342,
   "91dfcb8f07": 1798321017.6438625,
-  "b6b6b8351a": 1798321819.0502949
+  "b6b6b8351a": 1798321819.0502949,
+  "259e15d140": 1798372070.5216415,
+  "1ecaa71c79": 1798373049.2027059,
+  "0d7a3b4dab": 1798373738.3914826,
+  "7cfde6cfb9": 1798374821.6172664,
+  "232c0ba79d": 1798375877.2528028
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1385,7 +1412,8 @@
   "c9b6465ca4",
   "9a39d7f301",
   "2e83c06d13",
-  "f8f171a14d"
+  "f8f171a14d",
+  "3fedfeb1fe"
  ],
  "events": [
   {
@@ -1526,25 +1554,24 @@
   }
  ],
  "voices": [
-  "qa",
-  "explainer",
-  "narrative",
-  "wire",
-  "qa",
-  "explainer",
-  "analytical",
   "narrative",
   "wire",
   "explainer",
   "analytical",
+  "qa",
+  "narrative",
+  "explainer",
+  "wire",
+  "analytical",
+  "narrative",
+  "explainer",
   "qa"
  ],
  "stats": {
-  "runs": 95,
-  "posted": 49
+  "runs": 98,
+  "posted": 50
  },
  "styles": [
-  "cinematic|side_bar",
   "natural|bottom_fade",
   "natural|corner_cut",
   "cinematic|full_bleed",
@@ -1563,7 +1590,8 @@
   "natural|side_bar",
   "natural|full_bleed",
   "natural|bottom_fade",
-  "vivid_magazine|framed"
+  "vivid_magazine|framed",
+  "cinematic|blur_matte"
  ],
  "seen": [
   "d92889b86d",
