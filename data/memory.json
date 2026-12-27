@@ -1279,23 +1279,35 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-27T13:20:24+00:00"
+  },
+  {
+   "title": "Taiz Drone Strike Kills Seven",
+   "url": "https://ycynews.blogspot.com/2026/12/taiz-drone-strike-kills-seven.html",
+   "keywords": [
+    "taiz",
+    "houthi",
+    "yemeni",
+    "seven",
+    "school",
+    "drone"
+   ],
+   "category": "Education",
+   "voice": "explainer",
+   "cluster": "4194af043c",
+   "style": "warm_documentary|corner_cut",
+   "sources": [
+    "The Guardian",
+    "The Hindu"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-27T19:09:38+00:00"
   }
  ],
  "failed": {
-  "9ad02017c8": 1798302742.917966,
-  "be118847a3": 1798303276.3884892,
   "90a8778f32": 1798376925.8133335,
-  "9c410328c9": 1798304178.216874,
-  "b29a1ac0da": 1798305067.3964715,
-  "f7d21a6846": 1798305725.0664647,
-  "200d8a6d2b": 1798306275.2844536,
-  "0dd7eb942f": 1798306897.8803155,
-  "2baeb9f9a1": 1798307606.5549865,
-  "49b42f0437": 1798308797.1980214,
-  "ad67ed2843": 1798310182.6938198,
-  "7be50f31f2": 1798311250.3865638,
   "b5ba757a48": 1798312632.1050987,
-  "24c443ebd9": 1798313537.2438571,
+  "24c443ebd9": 1798395065.2270215,
   "afdf239681": 1798314527.1568463,
   "4971c5b55c": 1798315600.2644954,
   "f2d16579df": 1798316811.6140842,
@@ -1306,7 +1318,13 @@
   "1ecaa71c79": 1798373049.2027059,
   "0d7a3b4dab": 1798373738.3914826,
   "7cfde6cfb9": 1798374821.6172664,
-  "232c0ba79d": 1798375877.2528028
+  "232c0ba79d": 1798375877.2528028,
+  "312f4a01a9": 1798389457.915893,
+  "2c7a2b6112": 1798390858.5643222,
+  "43524961b0": 1798392123.0231187,
+  "5114031b47": 1798393300.7230115,
+  "d4e103fe1e": 1798396241.756232,
+  "d9b504cf3c": 1798397522.2951179
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1413,7 +1431,8 @@
   "9a39d7f301",
   "2e83c06d13",
   "f8f171a14d",
-  "3fedfeb1fe"
+  "3fedfeb1fe",
+  "7a76558591"
  ],
  "events": [
   {
@@ -1551,28 +1570,31 @@
   {
    "t": "2026-12-26T16:59:34+00:00",
    "m": "writer failed: 'int' object is not iterable"
+  },
+  {
+   "t": "2026-12-27T17:47:59+00:00",
+   "m": "writer failed: 'int' object is not subscriptable"
   }
  ],
  "voices": [
+  "analytical",
+  "narrative",
+  "explainer",
+  "qa",
+  "analytical",
   "narrative",
   "wire",
   "explainer",
-  "analytical",
   "qa",
   "narrative",
-  "explainer",
-  "wire",
   "analytical",
-  "narrative",
-  "explainer",
-  "qa"
+  "explainer"
  ],
  "stats": {
-  "runs": 98,
-  "posted": 50
+  "runs": 101,
+  "posted": 51
  },
  "styles": [
-  "natural|bottom_fade",
   "natural|corner_cut",
   "cinematic|full_bleed",
   "natural|side_bar",
@@ -1591,7 +1613,8 @@
   "natural|full_bleed",
   "natural|bottom_fade",
   "vivid_magazine|framed",
-  "cinematic|blur_matte"
+  "cinematic|blur_matte",
+  "warm_documentary|corner_cut"
  ],
  "seen": [
   "d92889b86d",
