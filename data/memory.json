@@ -1302,18 +1302,40 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-27T19:09:38+00:00"
+  },
+  {
+   "title": "Hezbollah Commander Killed in Israeli Strike",
+   "url": "https://ycynews.blogspot.com/2026/12/hezbollah-commander-killed-in-israeli.html",
+   "keywords": [
+    "hezbollah",
+    "strike",
+    "israeli",
+    "israel",
+    "commander",
+    "lebanon"
+   ],
+   "category": "World",
+   "voice": "explainer",
+   "cluster": "c916592b26",
+   "style": "warm_documentary|framed",
+   "sources": [
+    "Al Jazeera",
+    "BBC",
+    "CBS News",
+    "DW",
+    "Euronews",
+    "France 24",
+    "NBC News",
+    "NPR"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-27T22:05:52+00:00"
   }
  ],
  "failed": {
   "90a8778f32": 1798376925.8133335,
-  "b5ba757a48": 1798312632.1050987,
   "24c443ebd9": 1798395065.2270215,
-  "afdf239681": 1798314527.1568463,
-  "4971c5b55c": 1798315600.2644954,
-  "f2d16579df": 1798316811.6140842,
-  "d668f318a4": 1798320213.1772342,
-  "91dfcb8f07": 1798321017.6438625,
-  "b6b6b8351a": 1798321819.0502949,
   "259e15d140": 1798372070.5216415,
   "1ecaa71c79": 1798373049.2027059,
   "0d7a3b4dab": 1798373738.3914826,
@@ -1324,7 +1346,10 @@
   "43524961b0": 1798392123.0231187,
   "5114031b47": 1798393300.7230115,
   "d4e103fe1e": 1798396241.756232,
-  "d9b504cf3c": 1798397522.2951179
+  "d9b504cf3c": 1798397522.2951179,
+  "11c5275e7f": 1798406638.6884727,
+  "aa4c15b2cb": 1798407518.5312133,
+  "9d51fa6624": 1798408681.6625144
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1432,7 +1457,8 @@
   "2e83c06d13",
   "f8f171a14d",
   "3fedfeb1fe",
-  "7a76558591"
+  "7a76558591",
+  "53c056aaea"
  ],
  "events": [
   {
@@ -1579,23 +1605,22 @@
  "voices": [
   "analytical",
   "narrative",
-  "explainer",
-  "qa",
-  "analytical",
-  "narrative",
   "wire",
   "explainer",
   "qa",
   "narrative",
   "analytical",
+  "explainer",
+  "wire",
+  "narrative",
+  "analytical",
   "explainer"
  ],
  "stats": {
-  "runs": 101,
-  "posted": 51
+  "runs": 103,
+  "posted": 52
  },
  "styles": [
-  "natural|corner_cut",
   "cinematic|full_bleed",
   "natural|side_bar",
   "vivid_magazine|side_bar",
@@ -1614,7 +1639,8 @@
   "natural|bottom_fade",
   "vivid_magazine|framed",
   "cinematic|blur_matte",
-  "warm_documentary|corner_cut"
+  "warm_documentary|corner_cut",
+  "warm_documentary|framed"
  ],
  "seen": [
   "d92889b86d",
@@ -1651,6 +1677,15 @@
   "ac6ce911bb",
   "a078682608",
   "41aba23c43",
-  "50bf5c1690"
+  "50bf5c1690",
+  "8c944eee01",
+  "ade31f0326",
+  "a616e331ce",
+  "2ca4e0b330",
+  "5e500c7e2f",
+  "8dee367b06",
+  "3867c35e17",
+  "e1c3c586f7",
+  "1fcffc42d8"
  ]
 }
