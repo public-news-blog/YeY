@@ -1230,6 +1230,31 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-26T22:06:41+00:00"
+  },
+  {
+   "title": "Ukrainian Robot Evacuation: Saving Civilians",
+   "url": "https://ycynews.blogspot.com/2026/12/ukrainian-robot-evacuation-saving.html",
+   "keywords": [
+    "robot",
+    "village",
+    "evacuate",
+    "ground",
+    "civilian",
+    "soldier"
+   ],
+   "category": "Technology",
+   "voice": "qa",
+   "cluster": "3604f858a5",
+   "style": "vivid_magazine|framed",
+   "sources": [
+    "ABC News",
+    "SCMP",
+    "Straits Times",
+    "The Independent"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-27T02:12:24+00:00"
   }
  ],
  "failed": {
@@ -1360,7 +1385,8 @@
   "fba8e4e0fb",
   "c9b6465ca4",
   "9a39d7f301",
-  "2e83c06d13"
+  "2e83c06d13",
+  "f8f171a14d"
  ],
  "events": [
   {
@@ -1501,7 +1527,6 @@
   }
  ],
  "voices": [
-  "wire",
   "qa",
   "explainer",
   "narrative",
@@ -1512,14 +1537,14 @@
   "narrative",
   "wire",
   "explainer",
-  "analytical"
+  "analytical",
+  "qa"
  ],
  "stats": {
-  "runs": 94,
-  "posted": 48
+  "runs": 95,
+  "posted": 49
  },
  "styles": [
-  "vivid_magazine|corner_cut",
   "cinematic|side_bar",
   "natural|bottom_fade",
   "natural|corner_cut",
@@ -1538,7 +1563,8 @@
   "cool_steel|bottom_fade",
   "natural|side_bar",
   "natural|full_bleed",
-  "natural|bottom_fade"
+  "natural|bottom_fade",
+  "vivid_magazine|framed"
  ],
  "seen": [
   "d92889b86d",
@@ -1574,6 +1600,7 @@
   "e233502941",
   "ac6ce911bb",
   "a078682608",
-  "41aba23c43"
+  "41aba23c43",
+  "50bf5c1690"
  ]
 }
