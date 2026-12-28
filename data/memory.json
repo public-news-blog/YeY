@@ -1331,6 +1331,30 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-27T22:05:52+00:00"
+  },
+  {
+   "title": "Netanyahu Protests: Clashes Highlight Tensions",
+   "url": "https://ycynews.blogspot.com/2026/12/netanyahu-protests-clashes-highlight.html",
+   "keywords": [
+    "protester",
+    "police",
+    "pro-netanyahu",
+    "tel",
+    "clash",
+    "aviv"
+   ],
+   "category": "Politics",
+   "voice": "explainer",
+   "cluster": "3429a284c0",
+   "style": "cool_steel|framed",
+   "sources": [
+    "BBC",
+    "DW",
+    "New York Times"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-28T05:04:37+00:00"
   }
  ],
  "failed": {
@@ -1358,7 +1382,14 @@
   "923e5a7aa0": 1798427953.5738668,
   "15e70bcba2": 1798428942.8663375,
   "bf2168f273": 1798429714.1227424,
-  "3d26f59860": 1798430335.8933485
+  "3d26f59860": 1798430335.8933485,
+  "056d82fb79": 1798431216.6828628,
+  "8b7ce04abc": 1798431561.7130814,
+  "899145b248": 1798432097.303833,
+  "0a27d4a44d": 1798432545.446651,
+  "14159c54e6": 1798432947.325499,
+  "f74ecb23d2": 1798433269.2338214,
+  "d4cd13af0b": 1798433878.0690362
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1467,7 +1498,8 @@
   "f8f171a14d",
   "3fedfeb1fe",
   "7a76558591",
-  "53c056aaea"
+  "53c056aaea",
+  "16a1449576"
  ],
  "events": [
   {
@@ -1613,24 +1645,23 @@
  ],
  "voices": [
   "narrative",
+  "qa",
   "analytical",
   "explainer",
   "wire",
-  "narrative",
   "qa",
+  "narrative",
+  "explainer",
   "analytical",
   "wire",
   "narrative",
-  "qa",
-  "analytical",
   "explainer"
  ],
  "stats": {
-  "runs": 106,
-  "posted": 52
+  "runs": 109,
+  "posted": 53
  },
  "styles": [
-  "cinematic|full_bleed",
   "natural|side_bar",
   "vivid_magazine|side_bar",
   "cool_steel|framed",
@@ -1649,7 +1680,8 @@
   "vivid_magazine|framed",
   "cinematic|blur_matte",
   "warm_documentary|corner_cut",
-  "warm_documentary|framed"
+  "warm_documentary|framed",
+  "cool_steel|framed"
  ],
  "seen": [
   "d92889b86d",
