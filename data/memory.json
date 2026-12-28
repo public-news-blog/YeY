@@ -1407,12 +1407,34 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-28T19:17:04+00:00"
+  },
+  {
+   "title": "Cuba Strikes: Trump Authorizes Response",
+   "url": "https://ycynews.blogspot.com/2026/12/cuba-strikes-trump-authorizes-response.html",
+   "keywords": [
+    "finished",
+    "trump",
+    "cuba",
+    "strike",
+    "we're",
+    "replay"
+   ],
+   "category": "Politics",
+   "voice": "narrative",
+   "cluster": "1bb7b24fb5",
+   "style": "cool_steel|full_bleed",
+   "sources": [
+    "France 24",
+    "NPR",
+    "The Hill",
+    "The Independent"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-28T22:08:14+00:00"
   }
  ],
  "failed": {
-  "11c5275e7f": 1798406638.6884727,
-  "aa4c15b2cb": 1798407518.5312133,
-  "9d51fa6624": 1798408681.6625144,
   "38739ab3ab": 1798424022.24368,
   "35af3b85de": 1798424773.7931852,
   "514b8b7491": 1798425558.0664802,
@@ -1448,7 +1470,12 @@
   "b3610b408a": 1798481539.219116,
   "578b18c8d5": 1798482310.2276442,
   "8796c56fc8": 1798483465.3514934,
-  "7ca35df114": 1798484487.147879
+  "7ca35df114": 1798484487.147879,
+  "7235738306": 1798492902.8396966,
+  "7f375e089e": 1798493399.6297708,
+  "7786ba1821": 1798493997.9298277,
+  "e6dedcaf68": 1798494571.1701138,
+  "96025ba1a1": 1798495153.5052745
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1560,7 +1587,8 @@
   "53c056aaea",
   "16a1449576",
   "14a983216b",
-  "4bd7e8487d"
+  "4bd7e8487d",
+  "f8e5a636d2"
  ],
  "events": [
   {
@@ -1705,25 +1733,24 @@
   }
  ],
  "voices": [
-  "narrative",
-  "analytical",
-  "wire",
-  "qa",
-  "narrative",
-  "analytical",
   "wire",
   "explainer",
   "narrative",
   "qa",
   "wire",
-  "analytical"
+  "analytical",
+  "explainer",
+  "qa",
+  "wire",
+  "analytical",
+  "explainer",
+  "narrative"
  ],
  "stats": {
-  "runs": 117,
-  "posted": 55
+  "runs": 119,
+  "posted": 56
  },
  "styles": [
-  "cool_steel|framed",
   "natural|full_bleed",
   "vivid_magazine|corner_cut",
   "cool_steel|side_bar",
@@ -1742,7 +1769,8 @@
   "warm_documentary|framed",
   "cool_steel|framed",
   "cool_steel|side_bar",
-  "natural|side_bar"
+  "natural|side_bar",
+  "cool_steel|full_bleed"
  ],
  "seen": [
   "d92889b86d",
