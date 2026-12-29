@@ -1432,18 +1432,41 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-28T22:08:14+00:00"
+  },
+  {
+   "title": "Megaspeed Nvidia Scandal: $162M Charge",
+   "url": "https://ycynews.blogspot.com/2026/12/megaspeed-nvidia-scandal-162m-charge.html",
+   "keywords": [
+    "megaspeed",
+    "nvidia",
+    "singapore",
+    "charge",
+    "chip",
+    "alleged"
+   ],
+   "category": "Technology",
+   "voice": "narrative",
+   "cluster": "6552fb9755",
+   "style": "cinematic|corner_cut",
+   "sources": [
+    "ABC News",
+    "BBC",
+    "CBS News",
+    "CNBC",
+    "NBC News",
+    "NPR",
+    "New York Times",
+    "TechCrunch"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-29T03:19:39+00:00"
   }
  ],
  "failed": {
-  "38739ab3ab": 1798424022.24368,
-  "35af3b85de": 1798424773.7931852,
-  "514b8b7491": 1798425558.0664802,
-  "6f30fe8174": 1798426419.4541407,
-  "b32c38d4a5": 1798427239.9311562,
-  "923e5a7aa0": 1798427953.5738668,
   "15e70bcba2": 1798428942.8663375,
   "bf2168f273": 1798429714.1227424,
-  "3d26f59860": 1798458127.9624732,
+  "3d26f59860": 1798513375.7958298,
   "056d82fb79": 1798431216.6828628,
   "8b7ce04abc": 1798431561.7130814,
   "899145b248": 1798432097.303833,
@@ -1453,7 +1476,7 @@
   "d4cd13af0b": 1798433878.0690362,
   "6552fb9755": 1798458625.8345728,
   "d8f9bb5983": 1798459075.5153365,
-  "a1075485ba": 1798459535.0107431,
+  "a1075485ba": 1798512408.4633048,
   "2a1d58bf9e": 1798459947.8903801,
   "d92ca4df1d": 1798460458.2097428,
   "2e3e6ef8b3": 1798460881.056131,
@@ -1475,7 +1498,9 @@
   "7f375e089e": 1798493399.6297708,
   "7786ba1821": 1798493997.9298277,
   "e6dedcaf68": 1798494571.1701138,
-  "96025ba1a1": 1798495153.5052745
+  "96025ba1a1": 1798495153.5052745,
+  "a79a2eafa2": 1798510613.977487,
+  "50d4e26555": 1798511639.6402779
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1588,7 +1613,8 @@
   "16a1449576",
   "14a983216b",
   "4bd7e8487d",
-  "f8e5a636d2"
+  "f8e5a636d2",
+  "8bb24ec3c1"
  ],
  "events": [
   {
@@ -1733,25 +1759,24 @@
   }
  ],
  "voices": [
+  "analytical",
+  "explainer",
+  "qa",
   "wire",
+  "analytical",
   "explainer",
   "narrative",
-  "qa",
   "wire",
   "analytical",
   "explainer",
   "qa",
-  "wire",
-  "analytical",
-  "explainer",
   "narrative"
  ],
  "stats": {
-  "runs": 119,
-  "posted": 56
+  "runs": 121,
+  "posted": 57
  },
  "styles": [
-  "natural|full_bleed",
   "vivid_magazine|corner_cut",
   "cool_steel|side_bar",
   "natural|framed",
@@ -1770,7 +1795,8 @@
   "cool_steel|framed",
   "cool_steel|side_bar",
   "natural|side_bar",
-  "cool_steel|full_bleed"
+  "cool_steel|full_bleed",
+  "cinematic|corner_cut"
  ],
  "seen": [
   "d92889b86d",
@@ -1826,6 +1852,7 @@
   "cebee89d78",
   "d4094e37de",
   "b83b2b605f",
-  "41e44e5d06"
+  "41e44e5d06",
+  "be37763cdb"
  ]
 }
