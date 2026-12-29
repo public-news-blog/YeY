@@ -1485,23 +1485,40 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-29T12:06:32+00:00"
+  },
+  {
+   "title": "Putin Missile Incident Threatens Europe",
+   "url": "https://ycynews.blogspot.com/2026/12/putin-missile-incident-threatens-europe.html",
+   "keywords": [
+    "missile",
+    "finland",
+    "russian",
+    "putin",
+    "crossed",
+    "finnish"
+   ],
+   "category": "World",
+   "voice": "narrative",
+   "cluster": "9ed64591d7",
+   "style": "vivid_magazine|blur_matte",
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "CBS News",
+    "DW",
+    "France 24",
+    "NPR",
+    "Sky News",
+    "Straits Times"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-29T17:51:06+00:00"
   }
  ],
  "failed": {
   "3d26f59860": 1798513375.7958298,
   "a1075485ba": 1798512408.4633048,
-  "2a1d58bf9e": 1798459947.8903801,
-  "d92ca4df1d": 1798460458.2097428,
-  "2e3e6ef8b3": 1798460881.056131,
-  "dcef5a297f": 1798461465.3867974,
-  "8acd76a49a": 1798461948.0388043,
-  "b63b420949": 1798463199.3997295,
-  "212b8b121a": 1798475566.4791045,
-  "8bfe1b16eb": 1798476499.0851254,
-  "fe09a138a8": 1798477252.9523473,
-  "a8ee2609fd": 1798478238.053001,
-  "f36e914e47": 1798479065.0285733,
-  "9adf803545": 1798479894.1726832,
   "3ee3ffa076": 1798480786.2862444,
   "b3610b408a": 1798481539.219116,
   "578b18c8d5": 1798482310.2276442,
@@ -1515,7 +1532,13 @@
   "a79a2eafa2": 1798510613.977487,
   "50d4e26555": 1798511639.6402779,
   "fb93d80a0d": 1798544533.99437,
-  "45df1c3969": 1798545242.2617629
+  "45df1c3969": 1798545242.2617629,
+  "48bf98f9b9": 1798561996.0658152,
+  "7d731abfdf": 1798562740.2830832,
+  "90a8778f32": 1798563648.9442487,
+  "3a5e6d8a97": 1798564174.2986288,
+  "cbff9c64e3": 1798565017.5384939,
+  "05a87df72d": 1798565930.6044216
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1630,7 +1653,8 @@
   "4bd7e8487d",
   "f8e5a636d2",
   "8bb24ec3c1",
-  "b0a8e45273"
+  "b0a8e45273",
+  "7b70b60928"
  ],
  "events": [
   {
@@ -1779,25 +1803,24 @@
   }
  ],
  "voices": [
-  "wire",
-  "analytical",
-  "explainer",
-  "narrative",
-  "wire",
-  "analytical",
-  "explainer",
   "qa",
   "narrative",
   "wire",
   "explainer",
-  "qa"
+  "qa",
+  "analytical",
+  "narrative",
+  "explainer",
+  "qa",
+  "analytical",
+  "wire",
+  "narrative"
  ],
  "stats": {
-  "runs": 122,
-  "posted": 58
+  "runs": 125,
+  "posted": 59
  },
  "styles": [
-  "cool_steel|side_bar",
   "natural|framed",
   "cool_steel|full_bleed",
   "natural|corner_cut",
@@ -1816,7 +1839,8 @@
   "natural|side_bar",
   "cool_steel|full_bleed",
   "cinematic|corner_cut",
-  "warm_documentary|blur_matte"
+  "warm_documentary|blur_matte",
+  "vivid_magazine|blur_matte"
  ],
  "seen": [
   "d92889b86d",
@@ -1873,6 +1897,12 @@
   "d4094e37de",
   "b83b2b605f",
   "41e44e5d06",
-  "be37763cdb"
+  "be37763cdb",
+  "b22c098b9e",
+  "9163b5ce5a",
+  "0e200a46bf",
+  "eed9f25ef4",
+  "938c647074",
+  "ccd7fd8c1b"
  ]
 }
