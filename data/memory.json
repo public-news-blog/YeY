@@ -1514,17 +1514,36 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-29T17:51:06+00:00"
+  },
+  {
+   "title": "Feijoo Nominated for Spain PM",
+   "url": "https://ycynews.blogspot.com/2026/12/feijoo-nominated-for-spain-pm.html",
+   "keywords": [
+    "king",
+    "conservative",
+    "feij",
+    "spain'",
+    "felipe",
+    "feijoo"
+   ],
+   "category": "Politics",
+   "voice": "analytical",
+   "cluster": "405a6f361d",
+   "style": "cinematic|full_bleed",
+   "sources": [
+    "ABC News",
+    "DW",
+    "Straits Times",
+    "Times of India"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-29T21:27:55+00:00"
   }
  ],
  "failed": {
   "3d26f59860": 1798513375.7958298,
   "a1075485ba": 1798512408.4633048,
-  "3ee3ffa076": 1798480786.2862444,
-  "b3610b408a": 1798481539.219116,
-  "578b18c8d5": 1798482310.2276442,
-  "8796c56fc8": 1798483465.3514934,
-  "7ca35df114": 1798484487.147879,
-  "7235738306": 1798492902.8396966,
   "7f375e089e": 1798493399.6297708,
   "7786ba1821": 1798493997.9298277,
   "e6dedcaf68": 1798494571.1701138,
@@ -1538,7 +1557,8 @@
   "90a8778f32": 1798563648.9442487,
   "3a5e6d8a97": 1798564174.2986288,
   "cbff9c64e3": 1798565017.5384939,
-  "05a87df72d": 1798565930.6044216
+  "05a87df72d": 1798565930.6044216,
+  "610ffef841": 1798579145.254133
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1654,7 +1674,8 @@
   "f8e5a636d2",
   "8bb24ec3c1",
   "b0a8e45273",
-  "7b70b60928"
+  "7b70b60928",
+  "e8725dca82"
  ],
  "events": [
   {
@@ -1803,8 +1824,6 @@
   }
  ],
  "voices": [
-  "qa",
-  "narrative",
   "wire",
   "explainer",
   "qa",
@@ -1814,14 +1833,15 @@
   "qa",
   "analytical",
   "wire",
-  "narrative"
+  "narrative",
+  "qa",
+  "analytical"
  ],
  "stats": {
-  "runs": 125,
-  "posted": 59
+  "runs": 126,
+  "posted": 60
  },
  "styles": [
-  "natural|framed",
   "cool_steel|full_bleed",
   "natural|corner_cut",
   "cinematic|side_bar",
@@ -1840,7 +1860,8 @@
   "cool_steel|full_bleed",
   "cinematic|corner_cut",
   "warm_documentary|blur_matte",
-  "vivid_magazine|blur_matte"
+  "vivid_magazine|blur_matte",
+  "cinematic|full_bleed"
  ],
  "seen": [
   "d92889b86d",
@@ -1903,6 +1924,7 @@
   "0e200a46bf",
   "eed9f25ef4",
   "938c647074",
-  "ccd7fd8c1b"
+  "ccd7fd8c1b",
+  "1747f85af5"
  ]
 }
