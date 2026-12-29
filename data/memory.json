@@ -1461,21 +1461,34 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-29T03:19:39+00:00"
+  },
+  {
+   "title": "Jarman Impey: AFL Player Dies in Murray River Accident",
+   "url": "https://ycynews.blogspot.com/2026/12/jarman-impey-afl-player-dies-in-murray.html",
+   "keywords": [
+    "impey",
+    "accident",
+    "jarman",
+    "australian",
+    "boating",
+    "dies"
+   ],
+   "category": "Sports",
+   "voice": "qa",
+   "cluster": "e7c2e14835",
+   "style": "warm_documentary|blur_matte",
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "The Independent"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-29T12:06:32+00:00"
   }
  ],
  "failed": {
-  "15e70bcba2": 1798428942.8663375,
-  "bf2168f273": 1798429714.1227424,
   "3d26f59860": 1798513375.7958298,
-  "056d82fb79": 1798431216.6828628,
-  "8b7ce04abc": 1798431561.7130814,
-  "899145b248": 1798432097.303833,
-  "0a27d4a44d": 1798432545.446651,
-  "14159c54e6": 1798432947.325499,
-  "f74ecb23d2": 1798433269.2338214,
-  "d4cd13af0b": 1798433878.0690362,
-  "6552fb9755": 1798458625.8345728,
-  "d8f9bb5983": 1798459075.5153365,
   "a1075485ba": 1798512408.4633048,
   "2a1d58bf9e": 1798459947.8903801,
   "d92ca4df1d": 1798460458.2097428,
@@ -1500,7 +1513,9 @@
   "e6dedcaf68": 1798494571.1701138,
   "96025ba1a1": 1798495153.5052745,
   "a79a2eafa2": 1798510613.977487,
-  "50d4e26555": 1798511639.6402779
+  "50d4e26555": 1798511639.6402779,
+  "fb93d80a0d": 1798544533.99437,
+  "45df1c3969": 1798545242.2617629
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1614,7 +1629,8 @@
   "14a983216b",
   "4bd7e8487d",
   "f8e5a636d2",
-  "8bb24ec3c1"
+  "8bb24ec3c1",
+  "b0a8e45273"
  ],
  "events": [
   {
@@ -1756,12 +1772,13 @@
   {
    "t": "2026-12-27T17:47:59+00:00",
    "m": "writer failed: 'int' object is not subscriptable"
+  },
+  {
+   "t": "2026-12-29T11:44:51+00:00",
+   "m": "writer failed: plan invalid"
   }
  ],
  "voices": [
-  "analytical",
-  "explainer",
-  "qa",
   "wire",
   "analytical",
   "explainer",
@@ -1770,14 +1787,16 @@
   "analytical",
   "explainer",
   "qa",
-  "narrative"
+  "narrative",
+  "wire",
+  "explainer",
+  "qa"
  ],
  "stats": {
-  "runs": 121,
-  "posted": 57
+  "runs": 122,
+  "posted": 58
  },
  "styles": [
-  "vivid_magazine|corner_cut",
   "cool_steel|side_bar",
   "natural|framed",
   "cool_steel|full_bleed",
@@ -1796,7 +1815,8 @@
   "cool_steel|side_bar",
   "natural|side_bar",
   "cool_steel|full_bleed",
-  "cinematic|corner_cut"
+  "cinematic|corner_cut",
+  "warm_documentary|blur_matte"
  ],
  "seen": [
   "d92889b86d",
