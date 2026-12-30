@@ -1539,16 +1539,37 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-29T21:27:55+00:00"
+  },
+  {
+   "title": "Houthi-Saudi Conflict Escalates",
+   "url": "https://ycynews.blogspot.com/2026/12/houthi-saudi-conflict-escalates.html",
+   "keywords": [
+    "saudi",
+    "houthi",
+    "arabia",
+    "yemen'",
+    "sea",
+    "red"
+   ],
+   "category": "Business",
+   "voice": "explainer",
+   "cluster": "6c37b32ff6",
+   "style": "cool_steel|blur_matte",
+   "sources": [
+    "Hindustan Times",
+    "New York Times",
+    "OilPrice",
+    "Straits Times",
+    "The Hindu"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-30T02:21:41+00:00"
   }
  ],
  "failed": {
   "3d26f59860": 1798513375.7958298,
   "a1075485ba": 1798512408.4633048,
-  "7f375e089e": 1798493399.6297708,
-  "7786ba1821": 1798493997.9298277,
-  "e6dedcaf68": 1798494571.1701138,
-  "96025ba1a1": 1798495153.5052745,
-  "a79a2eafa2": 1798510613.977487,
   "50d4e26555": 1798511639.6402779,
   "fb93d80a0d": 1798544533.99437,
   "45df1c3969": 1798545242.2617629,
@@ -1675,7 +1696,8 @@
   "8bb24ec3c1",
   "b0a8e45273",
   "7b70b60928",
-  "e8725dca82"
+  "e8725dca82",
+  "a711734923"
  ],
  "events": [
   {
@@ -1824,7 +1846,6 @@
   }
  ],
  "voices": [
-  "wire",
   "explainer",
   "qa",
   "analytical",
@@ -1835,14 +1856,14 @@
   "wire",
   "narrative",
   "qa",
-  "analytical"
+  "analytical",
+  "explainer"
  ],
  "stats": {
-  "runs": 126,
-  "posted": 60
+  "runs": 127,
+  "posted": 61
  },
  "styles": [
-  "cool_steel|full_bleed",
   "natural|corner_cut",
   "cinematic|side_bar",
   "natural|bottom_fade",
@@ -1861,7 +1882,8 @@
   "cinematic|corner_cut",
   "warm_documentary|blur_matte",
   "vivid_magazine|blur_matte",
-  "cinematic|full_bleed"
+  "cinematic|full_bleed",
+  "cool_steel|blur_matte"
  ],
  "seen": [
   "d92889b86d",
