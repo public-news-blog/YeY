@@ -1588,12 +1588,33 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-30T13:45:38+00:00"
+  },
+  {
+   "title": "Warriors trade Draymond Green for Davis",
+   "url": "https://ycynews.blogspot.com/2026/12/warriors-trade-draymond-green-for-davis.html",
+   "keywords": [
+    "davi",
+    "warrior",
+    "anthony",
+    "trade",
+    "curry",
+    "wizard"
+   ],
+   "category": "Sports",
+   "voice": "narrative",
+   "cluster": "0e56f79c7e",
+   "style": "warm_documentary|side_bar",
+   "sources": [
+    "CBS Sports",
+    "Japan Times",
+    "The Guardian"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-30T17:06:33+00:00"
   }
  ],
  "failed": {
-  "48bf98f9b9": 1798561996.0658152,
-  "7d731abfdf": 1798562740.2830832,
-  "90a8778f32": 1798563648.9442487,
   "3a5e6d8a97": 1798564174.2986288,
   "cbff9c64e3": 1798565017.5384939,
   "05a87df72d": 1798565930.6044216,
@@ -1603,7 +1624,8 @@
   "ee38d3983e": 1798633626.8371634,
   "a789fac575": 1798635430.4280646,
   "1afa5f53ea": 1798636516.1588116,
-  "be2a569e8e": 1798637631.0188565
+  "be2a569e8e": 1798637631.0188565,
+  "2e558b65e6": 1798649151.8486886
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1722,7 +1744,8 @@
   "7b70b60928",
   "e8725dca82",
   "a711734923",
-  "23fc4b07e9"
+  "23fc4b07e9",
+  "d5d68eed1e"
  ],
  "events": [
   {
@@ -1871,8 +1894,6 @@
   }
  ],
  "voices": [
-  "wire",
-  "narrative",
   "qa",
   "analytical",
   "explainer",
@@ -1882,14 +1903,15 @@
   "explainer",
   "narrative",
   "analytical",
-  "wire"
+  "wire",
+  "qa",
+  "narrative"
  ],
  "stats": {
-  "runs": 130,
-  "posted": 62
+  "runs": 131,
+  "posted": 63
  },
  "styles": [
-  "cinematic|side_bar",
   "natural|bottom_fade",
   "cool_steel|bottom_fade",
   "natural|side_bar",
@@ -1908,7 +1930,8 @@
   "vivid_magazine|blur_matte",
   "cinematic|full_bleed",
   "cool_steel|blur_matte",
-  "cool_steel|corner_cut"
+  "cool_steel|corner_cut",
+  "warm_documentary|side_bar"
  ],
  "seen": [
   "d92889b86d",
@@ -1973,6 +1996,7 @@
   "938c647074",
   "ccd7fd8c1b",
   "1747f85af5",
-  "c25e6e5c54"
+  "c25e6e5c54",
+  "fdd6cf9fdc"
  ]
 }
