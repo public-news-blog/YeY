@@ -1612,6 +1612,34 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-30T17:06:33+00:00"
+  },
+  {
+   "title": "California Winter Storm Floods",
+   "url": "https://ycynews.blogspot.com/2026/12/california-winter-storm-floods.html",
+   "keywords": [
+    "california",
+    "storm",
+    "flood",
+    "powerful",
+    "blizzard",
+    "massive"
+   ],
+   "category": "World",
+   "voice": "qa",
+   "cluster": "26d0a0be7a",
+   "style": "mono_contrast|side_bar",
+   "sources": [
+    "BBC",
+    "Euronews",
+    "France 24",
+    "Hindustan Times",
+    "Phys.org",
+    "Straits Times",
+    "The Hindu"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-31T00:59:37+00:00"
   }
  ],
  "failed": {
@@ -1630,7 +1658,12 @@
   "c7fb7ff662": 1798669245.5367367,
   "e4252c6ee5": 1798669935.588002,
   "c19b20725f": 1798670591.8960426,
-  "b9f2ef0647": 1798671191.1924753
+  "b9f2ef0647": 1798671191.1924753,
+  "daae1fdee4": 1798672657.1961467,
+  "6cd1596ceb": 1798673581.6123474,
+  "ab4e376fe1": 1798674752.6596887,
+  "e4f7ffbaf3": 1798676407.955191,
+  "9ce188e228": 1798677805.3814516
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1750,7 +1783,8 @@
   "e8725dca82",
   "a711734923",
   "23fc4b07e9",
-  "d5d68eed1e"
+  "d5d68eed1e",
+  "f4741844b4"
  ],
  "events": [
   {
@@ -1907,25 +1941,24 @@
   }
  ],
  "voices": [
-  "wire",
-  "qa",
-  "narrative",
-  "analytical",
-  "explainer",
-  "wire",
   "qa",
   "analytical",
   "explainer",
   "narrative",
   "qa",
-  "wire"
+  "wire",
+  "explainer",
+  "narrative",
+  "analytical",
+  "wire",
+  "explainer",
+  "qa"
  ],
  "stats": {
-  "runs": 134,
-  "posted": 63
+  "runs": 136,
+  "posted": 64
  },
  "styles": [
-  "natural|bottom_fade",
   "cool_steel|bottom_fade",
   "natural|side_bar",
   "natural|full_bleed",
@@ -1944,7 +1977,8 @@
   "cinematic|full_bleed",
   "cool_steel|blur_matte",
   "cool_steel|corner_cut",
-  "warm_documentary|side_bar"
+  "warm_documentary|side_bar",
+  "mono_contrast|side_bar"
  ],
  "seen": [
   "d92889b86d",
@@ -2010,6 +2044,7 @@
   "ccd7fd8c1b",
   "1747f85af5",
   "c25e6e5c54",
-  "fdd6cf9fdc"
+  "fdd6cf9fdc",
+  "03c1c5a8c8"
  ]
 }
