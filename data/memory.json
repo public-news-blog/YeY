@@ -1665,10 +1665,38 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-31T02:28:58+00:00"
+  },
+  {
+   "title": "Snapchat $350M Settlement",
+   "url": "https://ycynews.blogspot.com/2026/12/snapchat-350m-settlement.html",
+   "keywords": [
+    "snapchat",
+    "snap",
+    "teen",
+    "settlement",
+    "claim",
+    "pay"
+   ],
+   "category": "Technology",
+   "voice": "qa",
+   "cluster": "9fa75830f6",
+   "style": "natural|blur_matte",
+   "sources": [
+    "BBC",
+    "CNBC",
+    "CNET",
+    "Engadget",
+    "New York Times",
+    "Sky News",
+    "The Hill",
+    "The Verge"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-31T14:02:48+00:00"
   }
  ],
  "failed": {
-  "be2a569e8e": 1798637631.0188565,
   "2e558b65e6": 1798649151.8486886,
   "27666636e7": 1798666146.9768295,
   "3b7c53c1ef": 1798666951.7915864,
@@ -1693,7 +1721,8 @@
   "7e1b90bb13": 1798721357.55837,
   "304d2a43e1": 1798722075.6269262,
   "f276a994d1": 1798722852.4323876,
-  "4f662aaf4f": 1798723920.7758672
+  "4f662aaf4f": 1798723920.7758672,
+  "60f13e89b6": 1798725215.578308
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1815,7 +1844,8 @@
   "23fc4b07e9",
   "d5d68eed1e",
   "f4741844b4",
-  "b95e89c518"
+  "b95e89c518",
+  "57da14a068"
  ],
  "events": [
   {
@@ -1972,8 +2002,6 @@
   }
  ],
  "voices": [
-  "qa",
-  "analytical",
   "wire",
   "narrative",
   "qa",
@@ -1983,14 +2011,15 @@
   "wire",
   "qa",
   "analytical",
-  "explainer"
+  "explainer",
+  "narrative",
+  "qa"
  ],
  "stats": {
-  "runs": 140,
-  "posted": 65
+  "runs": 141,
+  "posted": 66
  },
  "styles": [
-  "natural|side_bar",
   "natural|full_bleed",
   "natural|bottom_fade",
   "vivid_magazine|framed",
@@ -2009,7 +2038,8 @@
   "cool_steel|corner_cut",
   "warm_documentary|side_bar",
   "mono_contrast|side_bar",
-  "natural|full_bleed"
+  "natural|full_bleed",
+  "natural|blur_matte"
  ],
  "seen": [
   "d92889b86d",
@@ -2077,6 +2107,7 @@
   "c25e6e5c54",
   "fdd6cf9fdc",
   "03c1c5a8c8",
-  "1cb0e76e58"
+  "1cb0e76e58",
+  "baf2cba3c1"
  ]
 }
