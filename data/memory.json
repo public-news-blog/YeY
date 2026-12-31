@@ -1640,6 +1640,31 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-31T00:59:37+00:00"
+  },
+  {
+   "title": "Cuba Strikes Expose GOP Divide",
+   "url": "https://ycynews.blogspot.com/2026/12/cuba-strikes-expose-gop-divide.html",
+   "keywords": [
+    "trump'",
+    "2028",
+    "cuba",
+    "strike",
+    "presidential",
+    "candidate"
+   ],
+   "category": "Politics",
+   "voice": "wire",
+   "cluster": "5d130faff3",
+   "style": "natural|full_bleed",
+   "sources": [
+    "CBS News",
+    "CNBC",
+    "Hindustan Times",
+    "NBC News"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2026-12-31T02:28:58+00:00"
   }
  ],
  "failed": {
@@ -1663,7 +1688,8 @@
   "6cd1596ceb": 1798673581.6123474,
   "ab4e376fe1": 1798674752.6596887,
   "e4f7ffbaf3": 1798676407.955191,
-  "9ce188e228": 1798677805.3814516
+  "9ce188e228": 1798677805.3814516,
+  "5dd3dbb4ee": 1798683470.4689374
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1784,7 +1810,8 @@
   "a711734923",
   "23fc4b07e9",
   "d5d68eed1e",
-  "f4741844b4"
+  "f4741844b4",
+  "b95e89c518"
  ],
  "events": [
   {
@@ -1941,8 +1968,6 @@
   }
  ],
  "voices": [
-  "qa",
-  "analytical",
   "explainer",
   "narrative",
   "qa",
@@ -1952,14 +1977,15 @@
   "analytical",
   "wire",
   "explainer",
-  "qa"
+  "qa",
+  "analytical",
+  "wire"
  ],
  "stats": {
-  "runs": 136,
-  "posted": 64
+  "runs": 137,
+  "posted": 65
  },
  "styles": [
-  "cool_steel|bottom_fade",
   "natural|side_bar",
   "natural|full_bleed",
   "natural|bottom_fade",
@@ -1978,7 +2004,8 @@
   "cool_steel|blur_matte",
   "cool_steel|corner_cut",
   "warm_documentary|side_bar",
-  "mono_contrast|side_bar"
+  "mono_contrast|side_bar",
+  "natural|full_bleed"
  ],
  "seen": [
   "d92889b86d",
@@ -2045,6 +2072,7 @@
   "1747f85af5",
   "c25e6e5c54",
   "fdd6cf9fdc",
-  "03c1c5a8c8"
+  "03c1c5a8c8",
+  "1cb0e76e58"
  ]
 }
