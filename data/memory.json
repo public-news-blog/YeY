@@ -1694,19 +1694,33 @@
    "video": true,
    "manual": false,
    "ts": "2026-12-31T14:02:48+00:00"
+  },
+  {
+   "title": "Aston Villa Mings Red Card Sparks Appeal",
+   "url": "https://ycynews.blogspot.com/2026/12/aston-villa-mings-red-card-sparks-appeal.html",
+   "keywords": [
+    "liverpool",
+    "villa",
+    "aston",
+    "ming",
+    "comeback",
+    "tyrone"
+   ],
+   "category": "Sports",
+   "voice": "wire",
+   "cluster": "796e210c9c",
+   "style": "natural|corner_cut",
+   "sources": [
+    "BBC",
+    "Sky Sports",
+    "The Guardian"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2026-12-31T23:32:40+00:00"
   }
  ],
  "failed": {
-  "27666636e7": 1798666146.9768295,
-  "3b7c53c1ef": 1798666951.7915864,
-  "8ba1175051": 1798667735.5555985,
-  "7be23dec51": 1798668483.738226,
-  "c6b73182a8": 1798668546.575747,
-  "c7fb7ff662": 1798669245.5367367,
-  "e4252c6ee5": 1798669935.588002,
-  "c19b20725f": 1798670591.8960426,
-  "b9f2ef0647": 1798671191.1924753,
-  "daae1fdee4": 1798672657.1961467,
   "6cd1596ceb": 1798673581.6123474,
   "ab4e376fe1": 1798674752.6596887,
   "e4f7ffbaf3": 1798676407.955191,
@@ -1747,7 +1761,13 @@
   "874931c5d8": 1798748954.4853883,
   "4f176a36b2": 1798749617.130052,
   "7bb9b7186b": 1798750283.8434753,
-  "eeb1a38f81": 1798750962.0491316
+  "eeb1a38f81": 1798750962.0491316,
+  "6870760929": 1798753546.7323234,
+  "941c1a27d7": 1798754379.739973,
+  "3560ba4a9c": 1798755312.959159,
+  "1f88221e28": 1798756541.213062,
+  "8bf757a243": 1798757896.6663485,
+  "55cfebfd4e": 1798759119.0455737
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1870,7 +1890,8 @@
   "d5d68eed1e",
   "f4741844b4",
   "b95e89c518",
-  "57da14a068"
+  "57da14a068",
+  "04631f4d52"
  ],
  "events": [
   {
@@ -2027,25 +2048,24 @@
   }
  ],
  "voices": [
-  "qa",
-  "analytical",
-  "explainer",
-  "narrative",
-  "qa",
-  "wire",
-  "analytical",
   "narrative",
   "explainer",
   "qa",
   "wire",
-  "analytical"
+  "analytical",
+  "explainer",
+  "qa",
+  "wire",
+  "narrative",
+  "explainer",
+  "analytical",
+  "wire"
  ],
  "stats": {
-  "runs": 150,
-  "posted": 66
+  "runs": 153,
+  "posted": 67
  },
  "styles": [
-  "natural|full_bleed",
   "natural|bottom_fade",
   "vivid_magazine|framed",
   "cinematic|blur_matte",
@@ -2064,7 +2084,8 @@
   "warm_documentary|side_bar",
   "mono_contrast|side_bar",
   "natural|full_bleed",
-  "natural|blur_matte"
+  "natural|blur_matte",
+  "natural|corner_cut"
  ],
  "seen": [
   "d92889b86d",
