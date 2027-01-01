@@ -1832,48 +1832,48 @@
    "video": true,
    "manual": false,
    "ts": "2027-01-01T16:31:53+00:00"
+  },
+  {
+   "title": "Bengals clinch seventh AFC North title",
+   "url": "https://ycynews.blogspot.com/2027/01/bengals-clinch-seventh-afc-north-title.html",
+   "keywords": [
+    "bengal",
+    "raven",
+    "burrow",
+    "afc",
+    "overtime",
+    "clinch"
+   ],
+   "category": "Sports",
+   "voice": "analytical",
+   "cluster": "ea7324fe9a",
+   "style": "cinematic|framed",
+   "sources": [
+    "BBC",
+    "Sky Sports",
+    "The Guardian"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2027-01-01T23:02:45+00:00"
   }
  ],
  "failed": {
-  "9ce188e228": 1798751699.11435,
-  "796e210c9c": 1798734876.4764557,
-  "c08e1b766f": 1798735509.9948795,
-  "d3b18e75b2": 1798736218.9741676,
-  "ad16df88a8": 1798736986.2085667,
-  "eb2cdf8c74": 1798737653.271392,
-  "cf685c50e7": 1798738370.3855062,
-  "971d89dd6d": 1798739008.645651,
-  "2e92ce8459": 1798739601.797896,
-  "04f4f0fd7b": 1798740286.4180892,
-  "079eb999e1": 1798741219.5342243,
-  "de64330c19": 1798741780.4260895,
-  "4c50b67468": 1798742352.9227946,
-  "06b0148509": 1798742826.6887562,
-  "b2a829b63d": 1798743267.246337,
-  "41fb28f236": 1798743749.867001,
-  "f594ea2e4e": 1798744237.5679777,
-  "ae246dd22c": 1798744644.6665761,
-  "113a89c477": 1798745280.0964148,
-  "160dad9dee": 1798746209.7047894,
-  "f0db383c67": 1798746880.3323925,
-  "d9a1e55241": 1798747631.5121117,
-  "c99cd22e15": 1798748239.1460128,
-  "874931c5d8": 1798748954.4853883,
-  "4f176a36b2": 1798749617.130052,
-  "7bb9b7186b": 1798750283.8434753,
-  "eeb1a38f81": 1798750962.0491316,
-  "6870760929": 1798753546.7323234,
-  "941c1a27d7": 1798754379.739973,
-  "3560ba4a9c": 1798755312.959159,
-  "1f88221e28": 1798756541.213062,
-  "8bf757a243": 1798757896.6663485,
   "55cfebfd4e": 1798759119.0455737,
   "b334e2cda1": 1798761249.6767063,
   "022dd646af": 1798769489.4648218,
   "9f3ecb4108": 1798769965.9506319,
   "47367e9bca": 1798770875.5165718,
   "0326aea614": 1798803707.8094692,
-  "acee2f8f90": 1798804396.5466406
+  "acee2f8f90": 1798804396.5466406,
+  "58abd5317d": 1798838610.8761172,
+  "bb95fc560d": 1798839385.6125278,
+  "a48b21bf9c": 1798840165.5708678,
+  "649ea79836": 1798840791.5342138,
+  "739655af09": 1798841512.2476594,
+  "920a4a35e8": 1798842471.9584763,
+  "bfd9c3cd44": 1798843320.5288942,
+  "ec0b7dc971": 1798843992.5399406
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -2001,7 +2001,8 @@
   "f526e26c14",
   "7ac9d7ebcb",
   "35505dcd51",
-  "a707e31fb5"
+  "a707e31fb5",
+  "ca157cd378"
  ],
  "events": [
   {
@@ -2158,25 +2159,24 @@
   }
  ],
  "voices": [
-  "analytical",
-  "wire",
-  "narrative",
   "qa",
-  "explainer",
   "analytical",
-  "wire",
   "narrative",
+  "wire",
   "explainer",
   "qa",
   "analytical",
-  "narrative"
+  "wire",
+  "explainer",
+  "narrative",
+  "qa",
+  "analytical"
  ],
  "stats": {
-  "runs": 158,
-  "posted": 71
+  "runs": 161,
+  "posted": 72
  },
  "styles": [
-  "warm_documentary|framed",
   "cool_steel|framed",
   "cool_steel|side_bar",
   "natural|side_bar",
@@ -2195,7 +2195,8 @@
   "vivid_magazine|framed",
   "mono_contrast|framed",
   "cinematic|bottom_fade",
-  "cool_steel|corner_cut"
+  "cool_steel|corner_cut",
+  "cinematic|framed"
  ],
  "seen": [
   "d92889b86d",
