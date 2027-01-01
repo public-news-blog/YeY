@@ -1774,12 +1774,39 @@
    "video": true,
    "manual": false,
    "ts": "2027-01-01T02:47:56+00:00"
+  },
+  {
+   "title": "Trump DC Golf: NCPC Approves Despite Challenges",
+   "url": "https://ycynews.blogspot.com/2027/01/trump-dc-golf-ncpc-approves-despite.html",
+   "keywords": [
+    "planning",
+    "golf",
+    "course",
+    "project",
+    "commission",
+    "approve"
+   ],
+   "category": "Politics",
+   "voice": "analytical",
+   "cluster": "0038b198e5",
+   "style": "cinematic|bottom_fade",
+   "sources": [
+    "ABC News",
+    "CBS News",
+    "Euronews",
+    "NBC News",
+    "NPR",
+    "New York Times",
+    "The Hill",
+    "The Hindu"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2027-01-01T12:05:47+00:00"
   }
  ],
  "failed": {
   "9ce188e228": 1798751699.11435,
-  "cc6db9decb": 1798717732.416916,
-  "b601ba38ca": 1798718425.5330553,
   "e03dfe6600": 1798719021.7982197,
   "a05ef28eea": 1798719890.2783394,
   "0c24709555": 1798720644.857085,
@@ -1823,7 +1850,9 @@
   "b334e2cda1": 1798761249.6767063,
   "022dd646af": 1798769489.4648218,
   "9f3ecb4108": 1798769965.9506319,
-  "47367e9bca": 1798770875.5165718
+  "47367e9bca": 1798770875.5165718,
+  "0326aea614": 1798803707.8094692,
+  "acee2f8f90": 1798804396.5466406
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1949,7 +1978,8 @@
   "57da14a068",
   "04631f4d52",
   "f526e26c14",
-  "7ac9d7ebcb"
+  "7ac9d7ebcb",
+  "35505dcd51"
  ],
  "events": [
   {
@@ -2106,9 +2136,6 @@
   }
  ],
  "voices": [
-  "qa",
-  "wire",
-  "narrative",
   "explainer",
   "analytical",
   "wire",
@@ -2117,14 +2144,16 @@
   "explainer",
   "analytical",
   "wire",
-  "narrative"
+  "narrative",
+  "explainer",
+  "qa",
+  "analytical"
  ],
  "stats": {
-  "runs": 156,
-  "posted": 69
+  "runs": 157,
+  "posted": 70
  },
  "styles": [
-  "cinematic|blur_matte",
   "warm_documentary|corner_cut",
   "warm_documentary|framed",
   "cool_steel|framed",
@@ -2143,7 +2172,8 @@
   "natural|blur_matte",
   "natural|corner_cut",
   "vivid_magazine|framed",
-  "mono_contrast|framed"
+  "mono_contrast|framed",
+  "cinematic|bottom_fade"
  ],
  "seen": [
   "d92889b86d",
