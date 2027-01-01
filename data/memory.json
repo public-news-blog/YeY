@@ -1803,18 +1803,39 @@
    "video": false,
    "manual": false,
    "ts": "2027-01-01T12:05:47+00:00"
+  },
+  {
+   "title": "Trump Car Tariffs Spark US-Canada Tensions",
+   "url": "https://ycynews.blogspot.com/2027/01/trump-car-tariffs-spark-us-canada.html",
+   "keywords": [
+    "tariff",
+    "auto",
+    "canadian",
+    "35",
+    "cars",
+    "part"
+   ],
+   "category": "Business",
+   "voice": "narrative",
+   "cluster": "74173a59a4",
+   "style": "cool_steel|corner_cut",
+   "sources": [
+    "CBS News",
+    "CNBC",
+    "DW",
+    "Hindustan Times",
+    "Japan Times",
+    "Motor1",
+    "NBC News",
+    "NPR"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2027-01-01T16:31:53+00:00"
   }
  ],
  "failed": {
   "9ce188e228": 1798751699.11435,
-  "e03dfe6600": 1798719021.7982197,
-  "a05ef28eea": 1798719890.2783394,
-  "0c24709555": 1798720644.857085,
-  "7e1b90bb13": 1798721357.55837,
-  "304d2a43e1": 1798722075.6269262,
-  "f276a994d1": 1798722852.4323876,
-  "4f662aaf4f": 1798723920.7758672,
-  "60f13e89b6": 1798725215.578308,
   "796e210c9c": 1798734876.4764557,
   "c08e1b766f": 1798735509.9948795,
   "d3b18e75b2": 1798736218.9741676,
@@ -1979,7 +2000,8 @@
   "04631f4d52",
   "f526e26c14",
   "7ac9d7ebcb",
-  "35505dcd51"
+  "35505dcd51",
+  "a707e31fb5"
  ],
  "events": [
   {
@@ -2136,7 +2158,6 @@
   }
  ],
  "voices": [
-  "explainer",
   "analytical",
   "wire",
   "narrative",
@@ -2147,14 +2168,14 @@
   "narrative",
   "explainer",
   "qa",
-  "analytical"
+  "analytical",
+  "narrative"
  ],
  "stats": {
-  "runs": 157,
-  "posted": 70
+  "runs": 158,
+  "posted": 71
  },
  "styles": [
-  "warm_documentary|corner_cut",
   "warm_documentary|framed",
   "cool_steel|framed",
   "cool_steel|side_bar",
@@ -2173,7 +2194,8 @@
   "natural|corner_cut",
   "vivid_magazine|framed",
   "mono_contrast|framed",
-  "cinematic|bottom_fade"
+  "cinematic|bottom_fade",
+  "cool_steel|corner_cut"
  ],
  "seen": [
   "d92889b86d",
@@ -2250,6 +2272,7 @@
   "68742e14c2",
   "a1b8ee8434",
   "dd82bc83b0",
-  "1f07e0425c"
+  "1f07e0425c",
+  "fcc33b764a"
  ]
 }
