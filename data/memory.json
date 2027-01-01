@@ -1718,10 +1718,36 @@
    "video": false,
    "manual": false,
    "ts": "2026-12-31T23:32:40+00:00"
+  },
+  {
+   "title": "Times Square Ball Drop: Crystal Ball & Security",
+   "url": "https://ycynews.blogspot.com/2026/12/times-square-ball-drop-crystal-ball.html",
+   "keywords": [
+    "square",
+    "ball",
+    "time",
+    "drop",
+    "eve",
+    "york"
+   ],
+   "category": "Entertainment",
+   "voice": "qa",
+   "cluster": "254a6bc2cd",
+   "style": "vivid_magazine|framed",
+   "sources": [
+    "ABC News",
+    "CBS News",
+    "Hindustan Times",
+    "Hollywood Reporter",
+    "Snopes",
+    "Variety"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2027-01-01T00:06:20+00:00"
   }
  ],
  "failed": {
-  "ab4e376fe1": 1798674752.6596887,
   "e4f7ffbaf3": 1798676407.955191,
   "9ce188e228": 1798751699.11435,
   "5dd3dbb4ee": 1798683470.4689374,
@@ -1766,7 +1792,8 @@
   "3560ba4a9c": 1798755312.959159,
   "1f88221e28": 1798756541.213062,
   "8bf757a243": 1798757896.6663485,
-  "55cfebfd4e": 1798759119.0455737
+  "55cfebfd4e": 1798759119.0455737,
+  "b334e2cda1": 1798761249.6767063
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1890,7 +1917,8 @@
   "f4741844b4",
   "b95e89c518",
   "57da14a068",
-  "04631f4d52"
+  "04631f4d52",
+  "f526e26c14"
  ],
  "events": [
   {
@@ -2047,8 +2075,6 @@
   }
  ],
  "voices": [
-  "narrative",
-  "explainer",
   "qa",
   "wire",
   "analytical",
@@ -2058,14 +2084,15 @@
   "narrative",
   "explainer",
   "analytical",
-  "wire"
+  "wire",
+  "narrative",
+  "qa"
  ],
  "stats": {
-  "runs": 153,
-  "posted": 67
+  "runs": 154,
+  "posted": 68
  },
  "styles": [
-  "natural|bottom_fade",
   "vivid_magazine|framed",
   "cinematic|blur_matte",
   "warm_documentary|corner_cut",
@@ -2084,7 +2111,8 @@
   "mono_contrast|side_bar",
   "natural|full_bleed",
   "natural|blur_matte",
-  "natural|corner_cut"
+  "natural|corner_cut",
+  "vivid_magazine|framed"
  ],
  "seen": [
   "d92889b86d",
@@ -2153,6 +2181,9 @@
   "fdd6cf9fdc",
   "03c1c5a8c8",
   "1cb0e76e58",
-  "baf2cba3c1"
+  "baf2cba3c1",
+  "2b228a305f",
+  "63942ba8ed",
+  "2af49094e5"
  ]
 }
