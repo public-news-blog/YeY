@@ -1745,12 +1745,39 @@
    "video": true,
    "manual": false,
    "ts": "2027-01-01T00:06:20+00:00"
+  },
+  {
+   "title": "Gurez Avalanche: 65 Dead in Kashmir",
+   "url": "https://ycynews.blogspot.com/2026/12/gurez-avalanche-65-dead-in-kashmir.html",
+   "keywords": [
+    "avalanche",
+    "kashmir",
+    "village",
+    "least",
+    "65",
+    "indian"
+   ],
+   "category": "World",
+   "voice": "narrative",
+   "cluster": "3a08f14906",
+   "style": "mono_contrast|framed",
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "BBC",
+    "CBS News",
+    "CNA",
+    "DW",
+    "Euronews",
+    "France 24"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2027-01-01T02:47:56+00:00"
   }
  ],
  "failed": {
-  "e4f7ffbaf3": 1798676407.955191,
   "9ce188e228": 1798751699.11435,
-  "5dd3dbb4ee": 1798683470.4689374,
   "cc6db9decb": 1798717732.416916,
   "b601ba38ca": 1798718425.5330553,
   "e03dfe6600": 1798719021.7982197,
@@ -1793,7 +1820,10 @@
   "1f88221e28": 1798756541.213062,
   "8bf757a243": 1798757896.6663485,
   "55cfebfd4e": 1798759119.0455737,
-  "b334e2cda1": 1798761249.6767063
+  "b334e2cda1": 1798761249.6767063,
+  "022dd646af": 1798769489.4648218,
+  "9f3ecb4108": 1798769965.9506319,
+  "47367e9bca": 1798770875.5165718
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -1918,7 +1948,8 @@
   "b95e89c518",
   "57da14a068",
   "04631f4d52",
-  "f526e26c14"
+  "f526e26c14",
+  "7ac9d7ebcb"
  ],
  "events": [
   {
@@ -2077,23 +2108,22 @@
  "voices": [
   "qa",
   "wire",
-  "analytical",
+  "narrative",
   "explainer",
+  "analytical",
+  "wire",
+  "narrative",
   "qa",
-  "wire",
-  "narrative",
   "explainer",
   "analytical",
   "wire",
-  "narrative",
-  "qa"
+  "narrative"
  ],
  "stats": {
-  "runs": 154,
-  "posted": 68
+  "runs": 156,
+  "posted": 69
  },
  "styles": [
-  "vivid_magazine|framed",
   "cinematic|blur_matte",
   "warm_documentary|corner_cut",
   "warm_documentary|framed",
@@ -2112,7 +2142,8 @@
   "natural|full_bleed",
   "natural|blur_matte",
   "natural|corner_cut",
-  "vivid_magazine|framed"
+  "vivid_magazine|framed",
+  "mono_contrast|framed"
  ],
  "seen": [
   "d92889b86d",
@@ -2184,6 +2215,11 @@
   "baf2cba3c1",
   "2b228a305f",
   "63942ba8ed",
-  "2af49094e5"
+  "2af49094e5",
+  "24bdc6d263",
+  "68742e14c2",
+  "a1b8ee8434",
+  "dd82bc83b0",
+  "1f07e0425c"
  ]
 }
