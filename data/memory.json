@@ -1879,12 +1879,32 @@
    "video": false,
    "manual": false,
    "ts": "2027-01-02T02:26:52+00:00"
+  },
+  {
+   "title": "Horror Movies 2027",
+   "url": "https://ycynews.blogspot.com/2027/01/horror-movies-2027.html",
+   "keywords": [
+    "anticipated",
+    "movie",
+    "film",
+    "2027",
+    "horror",
+    "original"
+   ],
+   "category": "Entertainment",
+   "voice": "narrative",
+   "cluster": "bd53b9b609",
+   "style": "vivid_magazine|side_bar",
+   "sources": [
+    "Hollywood Reporter",
+    "Variety"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2027-01-02T12:26:51+00:00"
   }
  ],
  "failed": {
-  "47367e9bca": 1798770875.5165718,
-  "0326aea614": 1798803707.8094692,
-  "acee2f8f90": 1798804396.5466406,
   "58abd5317d": 1798838610.8761172,
   "bb95fc560d": 1798839385.6125278,
   "a48b21bf9c": 1798840165.5708678,
@@ -1893,7 +1913,10 @@
   "920a4a35e8": 1798842471.9584763,
   "bfd9c3cd44": 1798843320.5288942,
   "ec0b7dc971": 1798843992.5399406,
-  "ae085cd48b": 1798856282.7643418
+  "ae085cd48b": 1798856282.7643418,
+  "19487e205b": 1798890664.6875274,
+  "4773c627ee": 1798891496.6316488,
+  "ca7e36af8c": 1798892246.1202474
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -2023,7 +2046,8 @@
   "35505dcd51",
   "a707e31fb5",
   "ca157cd378",
-  "f9e616ecd8"
+  "f9e616ecd8",
+  "4ebfd68fc6"
  ],
  "events": [
   {
@@ -2180,25 +2204,24 @@
   }
  ],
  "voices": [
-  "narrative",
-  "wire",
-  "explainer",
-  "qa",
   "analytical",
   "wire",
   "explainer",
   "narrative",
   "qa",
   "analytical",
+  "wire",
+  "narrative",
+  "explainer",
+  "qa",
   "wire",
   "narrative"
  ],
  "stats": {
-  "runs": 162,
-  "posted": 73
+  "runs": 164,
+  "posted": 74
  },
  "styles": [
-  "cool_steel|side_bar",
   "natural|side_bar",
   "cool_steel|full_bleed",
   "cinematic|corner_cut",
@@ -2217,7 +2240,8 @@
   "cinematic|bottom_fade",
   "cool_steel|corner_cut",
   "cinematic|framed",
-  "natural|framed"
+  "natural|framed",
+  "vivid_magazine|side_bar"
  ],
  "seen": [
   "d92889b86d",
