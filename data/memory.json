@@ -1856,13 +1856,32 @@
    "video": false,
    "manual": false,
    "ts": "2027-01-01T23:02:45+00:00"
+  },
+  {
+   "title": "Cuban Drones Surprise US Airstrike",
+   "url": "https://ycynews.blogspot.com/2027/01/cuban-drones-surprise-us-airstrike.html",
+   "keywords": [
+    "imminent",
+    "drone",
+    "believe",
+    "intelligence",
+    "cuban",
+    "threat"
+   ],
+   "category": "AI",
+   "voice": "narrative",
+   "cluster": "f14e833624",
+   "style": "natural|framed",
+   "sources": [
+    "Sky News",
+    "The Independent"
+   ],
+   "video": false,
+   "manual": false,
+   "ts": "2027-01-02T02:26:52+00:00"
   }
  ],
  "failed": {
-  "55cfebfd4e": 1798759119.0455737,
-  "b334e2cda1": 1798761249.6767063,
-  "022dd646af": 1798769489.4648218,
-  "9f3ecb4108": 1798769965.9506319,
   "47367e9bca": 1798770875.5165718,
   "0326aea614": 1798803707.8094692,
   "acee2f8f90": 1798804396.5466406,
@@ -1873,7 +1892,8 @@
   "739655af09": 1798841512.2476594,
   "920a4a35e8": 1798842471.9584763,
   "bfd9c3cd44": 1798843320.5288942,
-  "ec0b7dc971": 1798843992.5399406
+  "ec0b7dc971": 1798843992.5399406,
+  "ae085cd48b": 1798856282.7643418
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -2002,7 +2022,8 @@
   "7ac9d7ebcb",
   "35505dcd51",
   "a707e31fb5",
-  "ca157cd378"
+  "ca157cd378",
+  "f9e616ecd8"
  ],
  "events": [
   {
@@ -2159,8 +2180,6 @@
   }
  ],
  "voices": [
-  "qa",
-  "analytical",
   "narrative",
   "wire",
   "explainer",
@@ -2170,14 +2189,15 @@
   "explainer",
   "narrative",
   "qa",
-  "analytical"
+  "analytical",
+  "wire",
+  "narrative"
  ],
  "stats": {
-  "runs": 161,
-  "posted": 72
+  "runs": 162,
+  "posted": 73
  },
  "styles": [
-  "cool_steel|framed",
   "cool_steel|side_bar",
   "natural|side_bar",
   "cool_steel|full_bleed",
@@ -2196,7 +2216,8 @@
   "mono_contrast|framed",
   "cinematic|bottom_fade",
   "cool_steel|corner_cut",
-  "cinematic|framed"
+  "cinematic|framed",
+  "natural|framed"
  ],
  "seen": [
   "d92889b86d",
