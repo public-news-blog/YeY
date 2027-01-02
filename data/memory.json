@@ -1902,6 +1902,35 @@
    "video": false,
    "manual": false,
    "ts": "2027-01-02T12:26:51+00:00"
+  },
+  {
+   "title": "Mother of All Bombs on Iran Island",
+   "url": "https://ycynews.blogspot.com/2027/01/mother-of-all-bombs-on-iran-island.html",
+   "keywords": [
+    "bomb",
+    "mother",
+    "used",
+    "island",
+    "dropped",
+    "moab"
+   ],
+   "category": "World",
+   "voice": "narrative",
+   "cluster": "c8fa10fb54",
+   "style": "natural|full_bleed",
+   "sources": [
+    "BBC",
+    "Euronews",
+    "Hindustan Times",
+    "NBC News",
+    "New York Times",
+    "SCMP",
+    "Straits Times",
+    "The Hill"
+   ],
+   "video": true,
+   "manual": false,
+   "ts": "2027-01-02T17:00:19+00:00"
   }
  ],
  "failed": {
@@ -1916,7 +1945,10 @@
   "ae085cd48b": 1798856282.7643418,
   "19487e205b": 1798890664.6875274,
   "4773c627ee": 1798891496.6316488,
-  "ca7e36af8c": 1798892246.1202474
+  "ca7e36af8c": 1798892246.1202474,
+  "0fb9d540ca": 1798907599.9706633,
+  "9982561ce9": 1798908304.2810826,
+  "c28da7775a": 1798908902.984331
  },
  "channels": {
   "@BloombergTelevision": "UCdK2BueKxC9VxXh7e1Ne4oQ",
@@ -2047,7 +2079,8 @@
   "a707e31fb5",
   "ca157cd378",
   "f9e616ecd8",
-  "4ebfd68fc6"
+  "4ebfd68fc6",
+  "c17d69314f"
  ],
  "events": [
   {
@@ -2204,12 +2237,12 @@
   }
  ],
  "voices": [
-  "analytical",
-  "wire",
-  "explainer",
-  "narrative",
   "qa",
   "analytical",
+  "wire",
+  "narrative",
+  "explainer",
+  "qa",
   "wire",
   "narrative",
   "explainer",
@@ -2218,11 +2251,10 @@
   "narrative"
  ],
  "stats": {
-  "runs": 164,
-  "posted": 74
+  "runs": 166,
+  "posted": 75
  },
  "styles": [
-  "natural|side_bar",
   "cool_steel|full_bleed",
   "cinematic|corner_cut",
   "warm_documentary|blur_matte",
@@ -2241,7 +2273,8 @@
   "cool_steel|corner_cut",
   "cinematic|framed",
   "natural|framed",
-  "vivid_magazine|side_bar"
+  "vivid_magazine|side_bar",
+  "natural|full_bleed"
  ],
  "seen": [
   "d92889b86d",
@@ -2319,6 +2352,9 @@
   "a1b8ee8434",
   "dd82bc83b0",
   "1f07e0425c",
-  "fcc33b764a"
+  "fcc33b764a",
+  "9fb7a0a00d",
+  "c0453ea515",
+  "0ac9cf2afa"
  ]
 }
